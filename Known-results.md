@@ -87,3 +87,4 @@
 |Wii Sports Resort|2590|99%|0.7|
 |Wii Sports|1212|100%|0.7|
 |Xenoblade Chronicles|?|0%|0.7||
+|Zack and Wiki: Quest for Barbaros' Treasure|4533|34% - 58%|0.7.1||
