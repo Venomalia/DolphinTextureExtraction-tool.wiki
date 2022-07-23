@@ -30,15 +30,17 @@
 |Pokemon Colosseum|0|0%|0.7||
 |Pokemon XD|0|0%|0.7||
 |Prince of Persia: Warrior Within|0|0%|0.7||
-|Star Fox Assault|2926|17% - 79%|0.7||
+|Star Fox Adventures|0|0%|0.7.3||
+|Star Fox Assault|2924|94%|0.7.3||
+|SOULCALIBUR2||0%|0.7||
 |Super Mario Sunshine|1824|91%|0.7||
 |Super Smash Bros Melee|0|0%|0.7||
 |Tales of Symphonia||0%|0.7||
 |The Legend of Zelda Four Swords|1718|99%|0.7||
 |The Legend of Zelda The Wind Waker|4709|99%|0.7|set Extract textures from unknown files to true|
 |Tom Clancy's Splinter Cell|9|0%|0.7||
+|Tomb Raider - Legend|0|0%|0.7||
 |Tony Hawk's Pro Skater 4|0|0%|0.7||
-|Tony Hawk's Proving Ground|0|0%|0.7||
 |Tony Hawk's Underground|0|0%|0.7||
 
 ## Wii
@@ -71,7 +73,6 @@
 |Rune Factory Frontier|0|0%|0.7||
 |Rune Factory Tides of Destiny|0|0%|0.7||
 |SONIC COLOURS|3546|36% - 93%|0.7||
-|SOULCALIBUR2||0%|0.7||
 |SUPER MARIO GALAXY 1|3483|99%|0.7||
 |SUPER MARIO GALAXY 2|3159|99%|0.7||
 |SUPER PAPER MARIO|7397|60% - 99%|0.7||
@@ -82,7 +83,7 @@
 |Takt of Magic|2735|63%|0.7|set Extract textures from unknown files to true|
 |The Legend of Zelda Skyward Sword|6334|99%|0.7||
 |The Legend of Zelda Twilight|6396|99%|0.7||
-|Tomb Raider - Legend|0|0%|0.7||
+|Tony Hawk's Proving Ground|0|0%|0.7||
 |WarioWare Smooth Moves|8482|96%|0.7||
 |Wii Party|7431|78% - 99%|0.7|
 |Wii Sports Resort|2590|99%|0.7|
