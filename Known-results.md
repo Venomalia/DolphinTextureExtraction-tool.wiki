@@ -27,7 +27,8 @@
 |Paper Mario: The Thousand-Year Door|9101|37% - 97%|0.7||
 |Pikmin 1|488|23% - 47%|0.7||
 |Pikmin 2|3080|100%|0.7||
-|Pokemon XD & Colosseum|0|0%|0.7||
+|Pokemon Colosseum|0|0%|0.7||
+|Pokemon XD|0|0%|0.7||
 |Prince of Persia: Warrior Within|0|0%|0.7||
 |Star Fox Assault|2926|17% - 79%|0.7||
 |Super Mario Sunshine|1824|91%|0.7||
