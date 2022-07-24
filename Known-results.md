@@ -47,16 +47,21 @@
 |Game|Tex.|Rate|Ver.|Info|
 |----|--|---|---|---|
 |Animal Crossing Wii|2172|62%|0.7|
-|Boom Street|4856|100%|0.7||
+|Boom Street / Fortune Street|4856|100%|0.7||
+|Captain Rainbow|3132|97%|0.7.3.0||
 |Castlevania Judgment|5656|50%|0.7||
-|DONKEY KONG JUNGLE BEAT|1507|100%|0.7||
+|Donkey Kong Jungle Beat|1507|100%|0.7||
 |Dragon Ball Z - Budokai Tenkaichi 3|150|0%|0.7||
 |Driver - San Francisco|813|11%|0.7||
-|FFCC Crystal Bearers|?|0%|0.7||
-|FIFA 15 - Legacy Edition|262|4%|0.7||
-|Go Vacation|5637|35%|0.7
+|Earth Seeker|1623|94%|0.7.3.0||
+|Eledees / Elebits|2845|98%|0.7.3.0||
+|Fifa 15 - Legacy Edition|262|4%|0.7||
+|Final Fantasy Crystal Chronicles - Crystal Bearers|?|0%|0.7||
+|Final Fantasy Crystal Chronicles - My Life As a King|608|93%|0.7.3.0||
+|Fishing Resort|5981|90% - 100%|0.7.3.0||
+|Go Vacation|6157|35% - 88%|0.7.3.0||
 |Link's Crossbow Training|3183|100%|0.7||
-|Little King's Story|2604|48%|0.7||
+|Little King's Story|2605|73% - 98%|0.7.3.0||
 |Mario & Sonic at the London 2012 Olympic Games|5103|23% - 91%|0.7||
 |Mario Kart Wii|3362|97%|0.7||
 |Mario Party 8|0|0%|0.7||
@@ -68,21 +73,23 @@
 |Need for Speed - Undercover|0|0%|0.7||
 |New SUPER MARIO BROS. Wii|2381|87% - 99%|0.7||
 |Night's Journey of Dreams|2554|43%|0.7||
+|Opoona|281|0%|0.7.3.0||
 |Pandora s Tower||0%|0.7||
 |Punch Out|?|0%|0.7||
 |Rune Factory Frontier|0|0%|0.7||
 |Rune Factory Tides of Destiny|0|0%|0.7||
-|SONIC COLOURS|3546|36% - 93%|0.7||
-|SUPER MARIO GALAXY 1|3483|99%|0.7||
-|SUPER MARIO GALAXY 2|3159|99%|0.7||
-|SUPER PAPER MARIO|7397|60% - 99%|0.7||
+|Sonic Colours|3546|36% - 93%|0.7||
+|Super Mario Galaxy 1|3483|99%|0.7||
+|Super Mario Galaxy 2|3159|99%|0.7||
+|Super Paper Mario|7397|60% - 99%|0.7||
 |Sin & Punishment: Star Successor|1748|99%|0.7||
+|Sky Crawleres: Innocent Aces, the|2408|69% - 97%|0.7.3.0||
 |Sonic Adventuere|0|0%|0.7||
 |Spectrobes: Origins|12537|88%|0.7|
 |Super Smash Bros. Brawl|4142|14% - 16%|0.7||
 |Takt of Magic|2735|63%|0.7|set Extract textures from unknown files to true|
 |The Legend of Zelda Skyward Sword|6334|99%|0.7||
-|The Legend of Zelda Twilight|6396|99%|0.7||
+|The Legend of Zelda Twilight Princess|6396|99%|0.7||
 |Tony Hawk's Proving Ground|0|0%|0.7||
 |WarioWare Smooth Moves|8482|96%|0.7||
 |Wii Party|7431|78% - 99%|0.7|
