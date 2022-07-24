@@ -37,7 +37,7 @@
 |Super Smash Bros Melee|0|0%|0.7||
 |Tales of Symphonia||0%|0.7||
 |The Legend of Zelda Four Swords|1718|99%|0.7||
-|The Legend of Zelda The Wind Waker|4709|99%|0.7|set Extract textures from unknown files to true|
+|The Legend of Zelda The Wind Waker|4709|99%|0.7.3.1||
 |Tom Clancy's Splinter Cell|9|0%|0.7||
 |Tomb Raider - Legend|0|0%|0.7||
 |Tony Hawk's Pro Skater 4|0|0%|0.7||
