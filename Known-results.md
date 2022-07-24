@@ -58,6 +58,7 @@
 |Fifa 15 - Legacy Edition|262|4%|0.7||
 |Final Fantasy Crystal Chronicles - Crystal Bearers|?|0%|0.7||
 |Final Fantasy Crystal Chronicles - My Life As a King|608|93%|0.7.3.0||
+|Final Fantasy Crystal Chronicles - My Life As a Darklord|831|92%|0.7.3.0||
 |Fishing Resort|5981|90% - 100%|0.7.3.0||
 |Go Vacation|6157|35% - 88%|0.7.3.0||
 |Link's Crossbow Training|3183|100%|0.7||
@@ -87,7 +88,7 @@
 |Sonic Adventuere|0|0%|0.7||
 |Spectrobes: Origins|12537|88%|0.7|
 |Super Smash Bros. Brawl|4142|14% - 16%|0.7||
-|Takt of Magic|2735|63%|0.7|set Extract textures from unknown files to true|
+|Takt of Magic|2923|88%|0.7.3.0|set Extract textures from unknown files to true|
 |The Legend of Zelda Skyward Sword|6334|99%|0.7||
 |The Legend of Zelda Twilight Princess|6396|99%|0.7||
 |Tony Hawk's Proving Ground|0|0%|0.7||
