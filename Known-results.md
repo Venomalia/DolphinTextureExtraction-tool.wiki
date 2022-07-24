@@ -83,7 +83,7 @@
 |Super Mario Galaxy 2|3159|99%|0.7||
 |Super Paper Mario|7397|60% - 99%|0.7||
 |Sin & Punishment: Star Successor|1748|99%|0.7||
-|Sky Crawleres: Innocent Aces, the|2408|69% - 97%|0.7.3.0||
+|Sky Crawlers: Innocent Aces, the|2408|69% - 97%|0.7.3.0||
 |Sonic Adventuere|0|0%|0.7||
 |Spectrobes: Origins|12537|88%|0.7|
 |Super Smash Bros. Brawl|4142|14% - 16%|0.7||
