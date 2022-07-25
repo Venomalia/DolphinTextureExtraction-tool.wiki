@@ -94,7 +94,7 @@
 |Sky Crawlers: Innocent Aces, the|2408|69% - 97%|0.7.3.0||
 |Sonic Adventuere|0|0%|0.7||
 |Spectrobes: Origins|12537|88%|0.7|
-|Star Wars Force Unleashed|4618|98%|0.7.5.0||
+|Star Wars: The Force Unleashed|4618|98%|0.7.5.0||
 |Super Smash Bros. Brawl|4142|14% - 16%|0.7||
 |Takt of Magic|2923|88%|0.7.3.0|set Extract textures from unknown files to true|
 |The Legend of Zelda Skyward Sword|6334|99%|0.7||
