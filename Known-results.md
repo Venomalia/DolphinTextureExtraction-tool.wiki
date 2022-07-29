@@ -70,15 +70,15 @@
 |Mario & Sonic at the London 2012 Olympic Games|5103|23% - 91%|0.7||
 |Mario Kart Wii|3362|97%|0.7||
 |Mario Party 8|0|0%|0.7||
-|Mario Party 9|9770|99%|0.7||
+|Mario Party 9|9826|100%|0.7||
 |Mario Strikers Charged Football|840|21%|0.7||
 |Metroid Prime 3|0|0%|0.7||
-|Metroid Prime Trilogy|0|0%|0.7||
+|Metroid Prime Trilogy|0|0%|0.7.6.0||
 |Metroid: Other M|14000|34% - 98%|0.7||
 |Monster Lab|0|0%|0.7.3.1||
 |Munchables, the|0|0%|0.7.3.1||
 |Need for Speed - Undercover|0|0%|0.7||
-|New SUPER MARIO BROS. Wii|2381|87% - 99%|0.7||
+|New SUPER MARIO BROS. Wii|2336|86% - 99%|0.7.6.0||
 |Night's Journey of Dreams|2554|43%|0.7||
 |Opoona|281|0%|0.7.3.0||
 |Pandora s Tower||0%|0.7||
