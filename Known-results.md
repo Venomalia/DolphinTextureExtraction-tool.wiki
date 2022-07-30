@@ -2,6 +2,7 @@
 
 |Game|Tex.|Rate|Ver.|Info|
 |----|--|---|---|---|
+|Alien Hominid|1|0%|0.7.6.2||
 |Beyond Good and Evil|0|0%|0.7||
 |Donkey Konga 2|2205|97%|0.7||
 |Donkey Konga|0|0%|0.7||
@@ -30,9 +31,10 @@
 |Pokemon Colosseum|0|0%|0.7||
 |Pokemon XD|0|0%|0.7||
 |Prince of Persia: Warrior Within|0|0%|0.7||
+|Shonen Jump's One Piece: Grand Adventure|0|0%|0.7.6.2||
+|SoulCalibur 2||0%|0.7||
 |Star Fox Adventures|0|0%|0.7.3||
 |Star Fox Assault|2924|94%|0.7.3||
-|SOULCALIBUR2||0%|0.7||
 |Super Mario Sunshine|1824|91%|0.7||
 |Super Smash Bros Melee|0|0%|0.7||
 |Tales of Symphonia||0%|0.7||
@@ -42,6 +44,8 @@
 |Tomb Raider - Legend|0|0%|0.7||
 |Tony Hawk's Pro Skater 4|0|0%|0.7||
 |Tony Hawk's Underground|0|0%|0.7||
+|Viewtiful Joe 2|0|0%|0.7.6.2||
+|Wario World|0|0%|0.7.6.2||
 
 ## Wii
 |Game|Tex.|Rate|Ver.|Info|
