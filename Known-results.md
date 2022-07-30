@@ -35,6 +35,7 @@
 |Spyro: A Hero's Tail |2|0%|0.7.6.2||
 |Star Fox Adventures|0|0%|0.7.3||
 |Star Fox Assault|2924|94%|0.7.3||
+|Super Mario Strikers|1173|49% - 87%|0.7.6.2||
 |Super Mario Sunshine|1824|91%|0.7||
 |Super Smash Bros Melee|0|0%|0.7||
 |Tales of Symphonia||0%|0.7||
