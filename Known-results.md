@@ -24,7 +24,7 @@
 |Need for Speed - Carbon|0|0%|0.7||
 |Need for Speed - Underground|0|0%|0.7||
 |Odama|778|70% - 92%|0.7||
-|One Piece: Grand Adventure|0|0%|0.7||
+|One Piece: Grand Adventure|0|0%|0.7.6.2||
 |Paper Mario: The Thousand-Year Door|9101|37% - 97%|0.7||
 |Pikmin 1|488|23% - 47%|0.7||
 |Pikmin 2|3080|100%|0.7||
