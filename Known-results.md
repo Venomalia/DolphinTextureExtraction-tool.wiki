@@ -32,6 +32,7 @@
 |Pokemon XD|0|0%|0.7||
 |Prince of Persia: Warrior Within|0|0%|0.7||
 |SoulCalibur 2||0%|0.7||
+|Spyro: A Hero's Tail |2|0%|0.7.6.2||
 |Star Fox Adventures|0|0%|0.7.3||
 |Star Fox Assault|2924|94%|0.7.3||
 |Super Mario Sunshine|1824|91%|0.7||
