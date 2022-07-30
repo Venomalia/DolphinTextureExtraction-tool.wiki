@@ -31,7 +31,6 @@
 |Pokemon Colosseum|0|0%|0.7||
 |Pokemon XD|0|0%|0.7||
 |Prince of Persia: Warrior Within|0|0%|0.7||
-|Shonen Jump's One Piece: Grand Adventure|0|0%|0.7.6.2||
 |SoulCalibur 2||0%|0.7||
 |Star Fox Adventures|0|0%|0.7.3||
 |Star Fox Assault|2924|94%|0.7.3||
