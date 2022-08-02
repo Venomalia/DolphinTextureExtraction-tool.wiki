@@ -99,7 +99,7 @@
 |Spectrobes: Origins|12537|88%|0.7|
 |Star Wars: The Force Unleashed|4618|98%|0.7.5.0||
 |Super Smash Bros. Brawl|4142|14% - 16%|0.7||
-|Takt of Magic|2923|88%|0.7.3.0|set Extract textures from unknown files to true|
+|Takt of Magic|3612|99%|0.7.6.2|set Extract textures from unknown files to true|
 |Tales of Symphonia: Dawn of the New World|3972|19% - 22%|0.7.6.2|Need to extract .bin archives with 7zip|
 |The Legend of Zelda Skyward Sword|6334|99%|0.7||
 |The Legend of Zelda Twilight Princess|6396|99%|0.7||
