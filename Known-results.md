@@ -80,7 +80,6 @@
 |Metroid Prime Trilogy|0|0%|0.7.6.0||
 |Metroid: Other M|14000|34% - 98%|0.7||
 |Monster Lab|0|0%|0.7.3.1||
-|Munchables, the|0|0%|0.7.3.1||
 |Need for Speed - Undercover|0|0%|0.7||
 |New SUPER MARIO BROS. Wii|2336|86% - 99%|0.7.6.0||
 |Night's Journey of Dreams|2554|43%|0.7||
@@ -101,8 +100,10 @@
 |Star Wars: The Force Unleashed|4618|98%|0.7.5.0||
 |Super Smash Bros. Brawl|4142|14% - 16%|0.7||
 |Takt of Magic|2923|88%|0.7.3.0|set Extract textures from unknown files to true|
+|Tales of Symphonia: Dawn of the New World|3972|19% - 22%|0.7.6.2|Need to extract .bin archives with 7zip|
 |The Legend of Zelda Skyward Sword|6334|99%|0.7||
 |The Legend of Zelda Twilight Princess|6396|99%|0.7||
+|The Munchables|0|0%|0.7.3.1||
 |Tony Hawk's Proving Ground|0|0%|0.7||
 |Trauma Center - New Blood|831|31% - 78%|0.7.3.1||
 |WarioWare Smooth Moves|8482|96%|0.7||
