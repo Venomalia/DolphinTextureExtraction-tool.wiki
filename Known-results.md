@@ -38,6 +38,7 @@
 |Super Mario Sunshine|1824|91%|0.7||
 |Super Smash Bros Melee|0|0%|0.7||
 |Tales of Symphonia|2207|31%|0.7.8.0|[¹](#notes)|
+|Tales of Symphonia(CD2)|2191|29% - 32%|0.7.8.0|[¹](#notes)|
 |The Legend of Zelda Four Swords|1718|99%|0.7||
 |The Legend of Zelda The Wind Waker|4709|99%|0.7.3.1||
 |Tom Clancy's Splinter Cell|9|0%|0.7||
