@@ -37,7 +37,7 @@
 |Super Mario Strikers / Soccer|1173|49% - 87%|0.7.6.2||
 |Super Mario Sunshine|1824|91%|0.7||
 |Super Smash Bros Melee|0|0%|0.7||
-|Tales of Symphonia||0%|0.7||
+|Tales of Symphonia|2207|31%|0.7.8.0|[¹](#notes)|
 |The Legend of Zelda Four Swords|1718|99%|0.7||
 |The Legend of Zelda The Wind Waker|4709|99%|0.7.3.1||
 |Tom Clancy's Splinter Cell|9|0%|0.7||
@@ -51,7 +51,7 @@
 |Game|Tex.|Rate|Ver.|Info|
 |----|--|---|---|---|
 |Animal Crossing Wii|2172|62%|0.7|
-|Arc Rise Fantasia|5163|99%|0.7.3.1|set Extract textures from unknown files to true|
+|Arc Rise Fantasia|5163|99%|0.7.3.1|[¹](#notes)|
 |Boom Blox|10|0%|0.7.3.1||
 |Boom Street / Fortune Street|4856|100%|0.7||
 |Captain Rainbow|3132|97%|0.7.3.0||
@@ -66,7 +66,7 @@
 |Final Fantasy Crystal Chronicles - Crystal Bearers|?|0%|0.7||
 |Final Fantasy Crystal Chronicles - My Life As a King|608|93%|0.7.3.0||
 |Final Fantasy Crystal Chronicles - My Life As a Darklord|831|92%|0.7.3.0||
-|Final Fantasy Fables Chocobo's Dungeon|1267|4%|0.7.3.1||
+|Final Fantasy Fables Chocobo's Dungeon|5084|87%|0.7.8.0||
 |Fishing Resort|5981|90% - 100%|0.7.3.0||
 |Go Vacation|6157|35% - 88%|0.7.3.0||
 |Link's Crossbow Training|3183|100%|0.7||
@@ -99,8 +99,8 @@
 |Spectrobes: Origins|12537|88%|0.7|
 |Star Wars: The Force Unleashed|4618|98%|0.7.5.0||
 |Super Smash Bros. Brawl|4142|14% - 16%|0.7||
-|Takt of Magic|3612|99%|0.7.6.2|set Extract textures from unknown files to true|
-|Tales of Symphonia: Dawn of the New World|3972|19% - 22%|0.7.6.2|Need to extract .bin archives with 7zip|
+|Takt of Magic|3612|99%|0.7.6.2|[¹](#notes)|
+|Tales of Symphonia: Dawn of the New World|3972|19% - 22%|0.7.6.2|Need to extract .bin (MSCF) archives with 7zip|
 |The Legend of Zelda Skyward Sword|6334|99%|0.7||
 |The Legend of Zelda Twilight Princess|6396|99%|0.7||
 |The Munchables|0|0%|0.7.3.1||
@@ -112,3 +112,6 @@
 |Wii Sports|1212|100%|0.7|
 |Xenoblade Chronicles|?|0%|0.7||
 |Zack and Wiki: Quest for Barbaros' Treasure|4533|34% - 58%|0.7.1||
+
+## Notes
+1. set Extract textures from unknown files to true.
