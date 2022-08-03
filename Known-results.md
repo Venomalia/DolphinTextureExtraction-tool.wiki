@@ -57,21 +57,22 @@
 |Boom Street / Fortune Street|4856|100%|0.7||
 |Captain Rainbow|3132|97%|0.7.3.0||
 |Castlevania Judgment|5656|50%|0.7||
+|Disaster Day of Crisis|4082|35% - 92%|0.7.8.0|[¹](#notes)|
 |Disney's Guilty Party|0|0%|0.7.3.1||
 |Donkey Kong Jungle Beat|1507|100%|0.7||
 |Dragon Ball Z - Budokai Tenkaichi 3|150|0%|0.7||
 |Driver - San Francisco|813|11%|0.7||
-|Earth Seeker|1623|94%|0.7.3.0||
+|Earth Seeker|1711|98%|0.7.8.0|[¹](#notes)|
 |Eledees / Elebits|2845|98%|0.7.3.0||
 |Fifa 15 - Legacy Edition|262|4%|0.7||
-|Final Fantasy Crystal Chronicles - Crystal Bearers|?|0%|0.7||
+|Final Fantasy Crystal Chronicles - Crystal Bearers|881|4%|0.7.8.0|[¹](#notes)|
 |Final Fantasy Crystal Chronicles - My Life As a King|608|93%|0.7.3.0||
 |Final Fantasy Crystal Chronicles - My Life As a Darklord|831|92%|0.7.3.0||
 |Final Fantasy Fables Chocobo's Dungeon|5084|87%|0.7.8.0||
 |Fishing Resort|5981|90% - 100%|0.7.3.0||
-|Go Vacation|6157|35% - 88%|0.7.3.0||
+|Go Vacation|8102|37% - 95%|0.7.8.0|[¹](#notes)|
 |Link's Crossbow Training|3183|100%|0.7||
-|Little King's Story|2605|73% - 98%|0.7.3.0||
+|Little King's Story|3270|79% - 99%|0.7.8.0|[¹](#notes)|
 |Mario & Sonic at the London 2012 Olympic Games|5103|23% - 91%|0.7||
 |Mario Kart Wii|3362|97%|0.7||
 |Mario Party 8|0|0%|0.7||
