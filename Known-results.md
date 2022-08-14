@@ -66,8 +66,8 @@
 |Eledees / Elebits|2845|98%|0.7.3.0||
 |Fifa 15 - Legacy Edition|262|4%|0.7||
 |Final Fantasy Crystal Chronicles - Crystal Bearers|881|4%|0.7.8.0|[¹](#notes)|
-|Final Fantasy Crystal Chronicles - My Life As a King|608|93%|0.7.3.0||
 |Final Fantasy Crystal Chronicles - My Life As a Darklord|831|92%|0.7.3.0||
+|Final Fantasy Crystal Chronicles - My Life As a King|608|93%|0.7.3.0||
 |Final Fantasy Fables Chocobo's Dungeon|5084|87%|0.7.8.0||
 |Fishing Resort|5981|90% - 100%|0.7.3.0||
 |Go Vacation|8102|37% - 95%|0.7.8.0|[¹](#notes)|
@@ -96,16 +96,17 @@
 |Super Mario Galaxy 2|3159|99%|0.7||
 |Super Paper Mario|7397|60% - 99%|0.7||
 |Sin & Punishment: Star Successor|1748|99%|0.7||
-|Sky Crawlers: Innocent Aces, the|2408|69% - 97%|0.7.3.0||
-|Sonic Adventuere|0|0%|0.7||
+|Sonic Adventure|0|0%|0.7||
 |Spectrobes: Origins|12537|88%|0.7|
 |Star Wars: The Force Unleashed|4618|98%|0.7.5.0||
 |Super Smash Bros. Brawl|4142|14% - 16%|0.7||
 |Takt of Magic|3612|99%|0.7.6.2|[¹](#notes)|
 |Tales of Symphonia: Dawn of the New World|3972|19% - 22%|0.7.6.2|Need to extract .bin (MSCF) archives with 7zip|
+|The Kore Gang|3286|35% - 92%|0.7.8.0||
 |The Legend of Zelda Skyward Sword|6334|99%|0.7||
 |The Legend of Zelda Twilight Princess|6396|99%|0.7||
 |The Munchables|0|0%|0.7.3.1||
+|The Sky Crawlers: Innocent Aces|2408|69% - 97%|0.7.3.0||
 |Tony Hawk's Proving Ground|0|0%|0.7||
 |Trauma Center - New Blood|831|31% - 78%|0.7.3.1||
 |WarioWare Smooth Moves|8482|96%|0.7||
