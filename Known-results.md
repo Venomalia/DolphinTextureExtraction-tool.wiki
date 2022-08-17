@@ -73,7 +73,7 @@
 |Fragile Dreams: Farewell Ruins of the Moon|262|0%|0.7.9.0||
 |Go Vacation|8102|37% - 95%|0.7.8.0|[¹](#notes)|
 |Link's Crossbow Training|3183|100%|0.7||
-|Little King's Story|3270|79% - 99%|0.7.8.0|[¹](#notes)|
+|Little King's Story|4228|96%|0.7.9.0|[¹](#notes)|
 |Mario & Sonic at the London 2012 Olympic Games|5103|23% - 91%|0.7||
 |Mario Kart Wii|3362|97%|0.7||
 |Mario Party 8|0|0%|0.7||
