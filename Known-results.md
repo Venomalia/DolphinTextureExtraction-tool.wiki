@@ -52,7 +52,7 @@
 |Game|Tex.|Rate|Ver.|Info|
 |----|--|---|---|---|
 |Animal Crossing Wii|2172|62%|0.7|
-|Arc Rise Fantasia|5163|99%|0.7.3.1|[¹](#notes)|
+|Arc Rise Fantasia|6305|100%|0.7.9.0|[¹](#notes)|
 |Boom Blox|10|0%|0.7.3.1||
 |Boom Street / Fortune Street|4856|100%|0.7||
 |Captain Rainbow|3132|97%|0.7.3.0||
