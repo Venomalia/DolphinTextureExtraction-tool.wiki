@@ -64,12 +64,13 @@
 |Driver - San Francisco|813|11%|0.7||
 |Earth Seeker|1711|98%|0.7.8.0|[¹](#notes)|
 |Eledees / Elebits|2845|98%|0.7.3.0||
-|Fifa 15 - Legacy Edition|262|4%|0.7||
+|Fifa 15 - Legacy Edition|183|4%|0.7||
 |Final Fantasy Crystal Chronicles - Crystal Bearers|881|4%|0.7.8.0|[¹](#notes)|
 |Final Fantasy Crystal Chronicles - My Life As a Darklord|831|92%|0.7.3.0||
 |Final Fantasy Crystal Chronicles - My Life As a King|608|93%|0.7.3.0||
 |Final Fantasy Fables Chocobo's Dungeon|5084|87%|0.7.8.0||
 |Fishing Resort|5981|90% - 100%|0.7.3.0||
+|Fragile Dreams: Farewell Ruins of the Moon|262|0%|0.7.9.0||
 |Go Vacation|8102|37% - 95%|0.7.8.0|[¹](#notes)|
 |Link's Crossbow Training|3183|100%|0.7||
 |Little King's Story|3270|79% - 99%|0.7.8.0|[¹](#notes)|
@@ -82,6 +83,7 @@
 |Metroid Prime Trilogy|0|0%|0.7.6.0||
 |Metroid: Other M|14000|34% - 98%|0.7||
 |Monster Lab|0|0%|0.7.3.1||
+|Muramasa: The Demon Blade|222|2%|0.7.9.0||
 |Need for Speed - Undercover|0|0%|0.7||
 |New SUPER MARIO BROS. Wii|2336|86% - 99%|0.7.6.0||
 |Night's Journey of Dreams|2554|43%|0.7||
