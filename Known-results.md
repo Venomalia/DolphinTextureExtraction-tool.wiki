@@ -1,5 +1,6 @@
-## GameCube
+The number of textures varies depending on the version. pal versions usually have a few more.
 
+## GameCube
 |Game|Tex.|Rate|Ver.|Info|
 |----|--|---|---|---|
 |Alien Hominid|1|0%|0.7.6.2||
@@ -91,7 +92,7 @@
 |Pandora s Tower||0%|0.7||
 |Punch Out|?|0%|0.7||
 |Red Steel|953|5% - 26%|0.7.3.1||
-|Rune Factory Frontier|0|0%|0.7||
+|Rune Factory Frontier|4107|99%|0.8.2.6||
 |Rune Factory Tides of Destiny|0|0%|0.7||
 |Sonic Colours|3546|36% - 93%|0.7||
 |Super Mario Galaxy 1|3483|99%|0.7||
@@ -119,4 +120,4 @@
 |Zack and Wiki: Quest for Barbaros' Treasure|4533|34% - 58%|0.7.1||
 
 ## Notes
-1. set Extract textures from unknown files to true.
+1. set **Force** extract textures from unknown formats to `true`.
