@@ -93,7 +93,7 @@ The number of textures varies depending on the version. pal versions usually hav
 |Punch Out|?|0%|0.7||
 |Red Steel|953|5% - 26%|0.7.3.1||
 |Rune Factory Frontier|4107|99%|0.8.2.6||
-|Rune Factory Tides of Destiny|0|0%|0.7||
+|Rune Factory Tides of Destiny|2038|99%|0.8.2.6||
 |Sonic Colours|3546|36% - 93%|0.7||
 |Super Mario Galaxy 1|3483|99%|0.7||
 |Super Mario Galaxy 2|3159|99%|0.7||
