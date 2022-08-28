@@ -9,7 +9,7 @@
 **Syntax**: `formats`
 
 ## Extract
-> Extracts all textures as png files and calculates the dolphin textures hash name.
+> Extracts all textures as png files and calculates the dolphin textures hash.
 
 **Syntax**: `extract` `Input` `Output`[*](#notes) `Options`[*](#notes)
 
