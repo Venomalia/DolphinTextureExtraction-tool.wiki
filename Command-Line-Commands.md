@@ -40,7 +40,7 @@
 **Syntax**: `cut` `Input` `Output`[*](#notes) `Pattern`[*](#notes)
 
 **Input**: Full path to the input directory.  
-**Output**: Full path to the output directory, if not specified, a new folder will be created.
+**Output**: Full path to the output directory, if not specified, a new folder will be created.  
 **Pattern**: one or more file identifiers as string, if not specified a list of typical file identifiers is used.
 
 **example**: `cut "C:\Game" "TEST" "RARC" "bres"`
