@@ -76,7 +76,7 @@ The number of textures varies depending on the version. pal versions usually hav
 |Link's Crossbow Training|3183|100%|0.7||
 |Little King's Story|4228|96%|0.7.9.0|[¹](#notes)|
 |Mario & Sonic at the London 2012 Olympic Games|5103|23% - 91%|0.7||
-|Mario Kart Wii|3362|97%|0.7||
+|Mario Kart Wii|3391|97%|0.8.3.0||
 |Mario Party 8|0|0%|0.7||
 |Mario Party 9|9826|100%|0.7||
 |Mario Strikers Charged Football|840|21%|0.7||
