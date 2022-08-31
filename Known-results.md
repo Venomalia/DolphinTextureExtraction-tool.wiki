@@ -76,7 +76,7 @@ The number of textures varies depending on the version. pal versions usually hav
 |Link's Crossbow Training|3183|100%|0.7||
 |Little King's Story|4228|96%|0.7.9.0|[¹](#notes)|
 |Mario & Sonic at the London 2012 Olympic Games|5103|23% - 91%|0.7||
-|Mario Kart Wii|3391|97%|0.8.3.0||
+|Mario Kart Wii|3399|97%|0.8.3.3||
 |Mario Party 8|0|0%|0.7||
 |Mario Party 9|9826|100%|0.7||
 |Mario Strikers Charged Football|840|21%|0.7||
@@ -116,7 +116,7 @@ The number of textures varies depending on the version. pal versions usually hav
 |Wii Party|7431|78% - 99%|0.7|
 |Wii Sports Resort|2590|99%|0.7|
 |Wii Sports|1212|100%|0.7|
-|Xenoblade Chronicles|9963|97%|0.7.9.1|[¹](#notes)|
+|Xenoblade Chronicles|14781|98%|0.8.3.3|[¹](#notes)|
 |Zack and Wiki: Quest for Barbaros' Treasure|4533|34% - 58%|0.7.1||
 
 ## Notes
