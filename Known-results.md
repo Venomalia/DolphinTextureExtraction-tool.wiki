@@ -58,7 +58,7 @@ The number of textures varies depending on the version. pal versions usually hav
 |Boom Street / Fortune Street|4856|100%|0.7||
 |Captain Rainbow|3132|97%|0.7.3.0||
 |Castlevania Judgment|5656|50%|0.7||
-|Disaster Day of Crisis|4082|35% - 92%|0.7.8.0|[¹](#notes)|
+|Disaster Day of Crisis|4084|35% - 93%|0.8.3.3|[¹](#notes)|
 |Disney's Guilty Party|0|0%|0.7.3.1||
 |Donkey Kong Jungle Beat|1507|100%|0.7||
 |Dragon Ball Z - Budokai Tenkaichi 3|150|0%|0.7||
@@ -66,7 +66,7 @@ The number of textures varies depending on the version. pal versions usually hav
 |Earth Seeker|1711|98%|0.7.8.0|[¹](#notes)|
 |Eledees / Elebits|2845|98%|0.7.3.0||
 |Fifa 15 - Legacy Edition|183|4%|0.7||
-|Final Fantasy Crystal Chronicles - Crystal Bearers|881|4%|0.7.8.0|[¹](#notes)|
+|Final Fantasy Crystal Chronicles - Crystal Bearers|2228|18% - 23%|0.8.3.3|[¹](#notes)|
 |Final Fantasy Crystal Chronicles - My Life As a Darklord|831|92%|0.7.3.0||
 |Final Fantasy Crystal Chronicles - My Life As a King|608|93%|0.7.3.0||
 |Final Fantasy Fables Chocobo's Dungeon|5084|87%|0.7.8.0||
@@ -100,7 +100,7 @@ The number of textures varies depending on the version. pal versions usually hav
 |Super Paper Mario|7397|60% - 99%|0.7||
 |Sin & Punishment: Star Successor|1748|99%|0.7||
 |Sonic Adventure|0|0%|0.7||
-|Spectrobes: Origins|12537|88%|0.7|
+|Spectrobes: Origins|12963|88% - 100%|0.8.3.3|
 |Star Wars: The Force Unleashed|4618|98%|0.7.5.0||
 |Super Smash Bros. Brawl|4142|14% - 16%|0.7||
 |Takt of Magic|3612|99%|0.7.6.2|[¹](#notes)|
