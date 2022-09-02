@@ -23,6 +23,9 @@
 |`-f` `-force`|Tries to extract textures from unknown file formats, may cause errors.|
 |`-c` `-cleanup`|Uses the default folder cleanup.|
 |`-c:n` `-cleanup:none`|Retains the original folder structure.|
+|`-p:n` `-progress:none`|outputs only important events in the console.|
+|`-p:b` `-progress:bar`|shows the progress as a progress bar in the console.|
+|`-p:l` `-progress:list`|outputs the extracted textures as a list in the console.|
 |`-dmd` `-dolphinmipdetection`|Tries to Imitate dolphin mipmap detection.|
 |`-t i` `-tasks i`|Sets the maximum number of concurrent tasks. `i` = integer that represents the maximum degree of parallelism.|
 
