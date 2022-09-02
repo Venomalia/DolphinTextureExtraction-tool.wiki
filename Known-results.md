@@ -26,7 +26,7 @@ The number of textures varies depending on the version. pal versions usually hav
 |Odama|778|70% - 92%|0.7||
 |One Piece: Grand Adventure|0|0%|0.7.6.2||
 |Paper Mario: The Thousand-Year Door|9101|37% - 97%|0.7||
-|Pikmin 1|488|23% - 47%|0.7||
+|Pikmin 1|938|61% - 90%|0.8.4.0||
 |Pikmin 2|3080|100%|0.7||
 |Pokemon Colosseum|0|0%|0.7||
 |Pokemon XD|0|0%|0.7||
