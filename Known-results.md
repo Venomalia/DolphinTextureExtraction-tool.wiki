@@ -19,7 +19,7 @@ The number of textures varies depending on the version. pal versions usually hav
 |Mario Party 6|0|0%|0.7||
 |Mario Party 7|0|0%|0.7||
 |MarioGolf Toadstool Tour||0%|0.7||
-|Metroid Prime 1|0|0%|0.7||
+|Metroid Prime 1|7511|99%|0.8.9.0||
 |Metroid Prime 2|0|0%|0.7||
 |Need for Speed - Carbon|0|0%|0.7||
 |Need for Speed - Underground|0|0%|0.7||
@@ -60,6 +60,7 @@ The number of textures varies depending on the version. pal versions usually hav
 |Castlevania Judgment|5656|50%|0.7||
 |Disaster Day of Crisis|4084|35% - 93%|0.8.3.3|[¹](#notes)|
 |Disney's Guilty Party|0|0%|0.7.3.1||
+|Donkey Kong Country Returns|6839|79% - 99%|0.8.9.0||
 |Donkey Kong Jungle Beat|1507|100%|0.7||
 |Dragon Ball Z - Budokai Tenkaichi 3|150|0%|0.7||
 |Driver - San Francisco|813|11%|0.7||
