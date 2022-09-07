@@ -73,6 +73,7 @@ The number of textures varies depending on the version. pal versions usually hav
 |Final Fantasy Fables Chocobo's Dungeon|5084|87%|0.7.8.0||
 |Fishing Resort|5981|90% - 100%|0.7.3.0||
 |Fragile Dreams: Farewell Ruins of the Moon|262|0%|0.7.9.0||
+|Ghostbusters: the Video Game|2137|87% - 99%|0.8.9.0||
 |Go Vacation|8102|37% - 95%|0.7.8.0|[¹](#notes)|
 |Link's Crossbow Training|3183|100%|0.7||
 |Little King's Story|4228|96%|0.7.9.0|[¹](#notes)|
@@ -86,6 +87,7 @@ The number of textures varies depending on the version. pal versions usually hav
 |Metroid: Other M|14000|34% - 98%|0.7||
 |Monster Lab|0|0%|0.7.3.1||
 |Muramasa: The Demon Blade|222|2%|0.7.9.0||
+|Mushroom Men: the Spore Wars|2984|89% - 99%|0.8.9.0||
 |Need for Speed - Undercover|0|0%|0.7||
 |New SUPER MARIO BROS. Wii|2336|86% - 99%|0.7.6.0||
 |Night's Journey of Dreams|2554|43%|0.7||
