@@ -1,4 +1,4 @@
-The number of textures varies depending on the version. pal versions usually have a few more.
+the number of textures refers only to the base textures without mipmaps, the number of base textures varies greatly depending on the version. usually Pal versions have the most textures.
 
 ## GameCube
 |Game|Tex.|Rate|Ver.|Info|
