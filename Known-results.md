@@ -15,10 +15,10 @@ the number of textures refers only to the base textures without mipmaps, the num
 |LUIGI'S MANSION|2388|86% - 98%|0.7||
 |Mario Kart Double Dash!|2421|99%|0.7||
 |Mario Party 4|0|0%|0.7||
-|Mario Party 5|0|0%|0.7||
-|Mario Party 6|0|0%|0.7||
-|Mario Party 7|0|0%|0.7||
-|MarioGolf Toadstool Tour||0%|0.7||
+|Mario Party 5|1580|52% - 94%|0.8.12.0||
+|Mario Party 6|3381|52% - 94%|0.8.12.0||
+|Mario Party 7|2317|60% - 96%|0.8.12.0||
+|MarioGolf Toadstool Tour||0%|0.8.9.0||
 |Metroid Prime 1|7511|99%|0.8.9.0||
 |Metroid Prime 2|0|0%|0.7||
 |Need for Speed - Carbon|0|0%|0.7||
@@ -38,8 +38,8 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Super Mario Strikers / Soccer|1173|49% - 87%|0.7.6.2||
 |Super Mario Sunshine|1824|91%|0.7||
 |Super Smash Bros Melee|0|0%|0.7||
-|Tales of Symphonia|2207|31%|0.7.8.0|[¹](#notes)|
-|Tales of Symphonia(CD2)|2191|29% - 32%|0.7.8.0|[¹](#notes)|
+|Tales of Symphonia|5070|97%|0.8.12.0|[¹](#notes)|
+|Tales of Symphonia(CD2)|5069|97%|0.8.12.0|[¹](#notes)|
 |The Legend of Zelda Four Swords|1718|99%|0.7||
 |The Legend of Zelda The Wind Waker|4709|99%|0.7.3.1||
 |Tom Clancy's Splinter Cell|9|0%|0.7||
@@ -79,7 +79,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Little King's Story|4228|96%|0.7.9.0|[¹](#notes)|
 |Mario & Sonic at the London 2012 Olympic Games|5103|23% - 91%|0.7||
 |Mario Kart Wii|3399|97%|0.8.3.3||
-|Mario Party 8|0|0%|0.7||
+|Mario Party 8|2735|99%|0.8.12.0||
 |Mario Party 9|9826|100%|0.7||
 |Mario Strikers Charged Football|840|21%|0.7||
 |Metroid Prime 3|0|0%|0.7||
@@ -107,7 +107,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Star Wars: The Force Unleashed|4618|98%|0.7.5.0||
 |Super Smash Bros. Brawl|4142|14% - 16%|0.7||
 |Takt of Magic|3612|99%|0.7.6.2|[¹](#notes)|
-|Tales of Symphonia: Dawn of the New World|3972|19% - 22%|0.7.6.2|Need to extract .bin (MSCF) archives with 7zip|
+|Tales of Symphonia: Dawn of the New World|3972|19% - 22%|0.7.6.2|[¹](#notes)|
 |The Kore Gang|3286|35% - 92%|0.7.8.0||
 |The Legend of Zelda Skyward Sword|6334|99%|0.7||
 |The Legend of Zelda Twilight Princess|6396|99%|0.7||
