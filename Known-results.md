@@ -35,6 +35,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Pokemon XD|0|0%|0.7||
 |Prince of Persia: Warrior Within|0|0%|0.7||
 |Shinseiki GPX Cyber Formula|9|0%|0.8.2.6||
+|Sonic Adventure DX|0|0%|0.8.2.6||
 |SoulCalibur 2||0%|0.7||
 |Spyro: A Hero's Tail |2|0%|0.7.6.2||
 |Star Fox Adventures|0|0%|0.7.3||
