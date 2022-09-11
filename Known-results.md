@@ -3,6 +3,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 ## GameCube
 |Game|Tex.|Rate|Ver.|Info|
 |----|--|---|---|---|
+|007 Nightfire|11|0%|0.8.2.6||
 |Alien Hominid|1|0%|0.7.6.2||
 |Beyond Good and Evil|0|0%|0.7||
 |Donkey Konga 2|2205|97%|0.7||
