@@ -49,6 +49,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Tomb Raider - Legend|0|0%|0.7||
 |Tony Hawk's Pro Skater 4|0|0%|0.7||
 |Tony Hawk's Underground|0|0%|0.7||
+|Viewtiful Joe|118|0%|0.8.2.6||
 |Viewtiful Joe 2|0|0%|0.7.6.2||
 |Wario World|0|0%|0.7.6.2||
 
