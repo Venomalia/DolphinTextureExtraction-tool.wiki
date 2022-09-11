@@ -11,6 +11,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Dragon Ball Z - Sagas|0|0%|0.7||
 |F-ZERO GX||0%|0.7||||
 |Harvest Moon A Wonderful Life|4055|81%|0.7||
+|Kidou Senshi Gundam - Gundam vs. Z Gundam|43|48%|0.8.2.6||
 |Kirby Air Ride||0%|0.7||
 |LUIGI'S MANSION|2388|86% - 98%|0.7||
 |Mario Kart Double Dash!|2421|99%|0.7||
