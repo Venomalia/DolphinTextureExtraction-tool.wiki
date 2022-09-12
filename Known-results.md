@@ -7,8 +7,8 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Alien Hominid|1|0%|0.7.6.2||
 |Batman Vengeance|5|0%|0.8.2.6||
 |Beyond Good and Evil|0|0%|0.7||
-|Donkey Konga 2|2205|97%|0.7||
 |Donkey Konga|0|0%|0.7||
+|Donkey Konga 2|2205|97%|0.7||
 |Doshin the Giant|1992|84% - 98%|0.7||
 |Dragon Ball Z - Sagas|0|0%|0.7||
 |F-ZERO GX||0%|0.7||||
@@ -104,14 +104,13 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Red Steel|953|5% - 26%|0.7.3.1||
 |Rune Factory Frontier|4107|99%|0.8.2.6||
 |Rune Factory Tides of Destiny|2038|99%|0.8.2.6||
+|Sin & Punishment: Star Successor|1748|99%|0.7||
 |Sonic Colours|3546|36% - 93%|0.7||
+|Spectrobes: Origins|12963|88% - 100%|0.8.3.3|
+|Star Wars: The Force Unleashed|4618|98%|0.7.5.0||
 |Super Mario Galaxy 1|3483|99%|0.7||
 |Super Mario Galaxy 2|3159|99%|0.7||
 |Super Paper Mario|7397|60% - 99%|0.7||
-|Sin & Punishment: Star Successor|1748|99%|0.7||
-|Sonic Adventure|0|0%|0.7||
-|Spectrobes: Origins|12963|88% - 100%|0.8.3.3|
-|Star Wars: The Force Unleashed|4618|98%|0.7.5.0||
 |Super Smash Bros. Brawl|4142|14% - 16%|0.7||
 |Takt of Magic|3612|99%|0.7.6.2|[¹](#notes)|
 |Tales of Symphonia: Dawn of the New World|3972|19% - 22%|0.7.6.2|[¹](#notes)|
