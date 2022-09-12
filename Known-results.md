@@ -72,13 +72,13 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Driver - San Francisco|813|11%|0.7||
 |Earth Seeker|1711|98%|0.7.8.0|[¹](#notes)|
 |Eledees / Elebits|2845|98%|0.7.3.0||
-|Fire Emblem: Radiant Dawn|15365|97%|0.8.16.0||
 |Fatal Frame IV|149|0%|0.8.2.6||
 |Fifa 15 - Legacy Edition|183|4%|0.7||
 |Final Fantasy Crystal Chronicles - Crystal Bearers|2228|18% - 23%|0.8.3.3|[¹](#notes)|
 |Final Fantasy Crystal Chronicles - My Life As a Darklord|831|92%|0.7.3.0||
 |Final Fantasy Crystal Chronicles - My Life As a King|608|93%|0.7.3.0||
 |Final Fantasy Fables Chocobo's Dungeon|5084|87%|0.7.8.0||
+|Fire Emblem: Radiant Dawn|15365|97%|0.8.16.0||
 |Fishing Resort|5981|90% - 100%|0.7.3.0||
 |Fragile Dreams: Farewell Ruins of the Moon|262|0%|0.7.9.0||
 |Ghostbusters: the Video Game|2137|87% - 99%|0.8.9.0||
