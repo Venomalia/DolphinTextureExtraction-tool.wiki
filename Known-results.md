@@ -112,7 +112,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Super Mario Galaxy 1|3483|99%|0.7||
 |Super Mario Galaxy 2|3159|99%|0.7||
 |Super Paper Mario|7397|60% - 99%|0.7||
-|Super Smash Bros. Brawl|4142|14% - 16%|0.7||
+|Super Smash Bros. Brawl|22524|99%|0.9.0.0||
 |Takt of Magic|3612|99%|0.7.6.2|[¹](#notes)|
 |Tales of Symphonia: Dawn of the New World|3972|19% - 22%|0.7.6.2|[¹](#notes)|
 |The Kore Gang|3286|35% - 92%|0.7.8.0||
