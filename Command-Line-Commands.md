@@ -26,8 +26,8 @@
 |`-p:n` `-progress:none`|outputs only important events in the console.|
 |`-p:b` `-progress:bar`|shows the progress as a progress bar in the console.|
 |`-p:l` `-progress:list`|outputs the extracted textures as a list in the console.|
-|`-dmd` `-dolphinmipdetection`|Tries to Imitate dolphin mipmap detection.|
-|`-t i` `-tasks i`|Sets the maximum number of concurrent tasks. `i` = integer that represents the maximum degree of parallelism.|
+|`-dmd` `-dolphinmipdetection`|Tries to Imitate dolphin mipmap [detection](https://github.com/dolphin-emu/dolphin/pull/9737).|
+|`-t i` `-tasks i`|Sets the maximum number of concurrent tasks. `i` = integer that represents the maximum degree of parallelism. (default 4)|
 
 ## Unpack
 > Unpacks all files from all archives.
