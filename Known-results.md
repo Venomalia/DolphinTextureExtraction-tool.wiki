@@ -105,6 +105,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Red Steel|953|5% - 26%|0.7.3.1||
 |Rune Factory Frontier|4107|99%|0.8.2.6||
 |Rune Factory Tides of Destiny|2038|99%|0.8.2.6||
+|Sengoku Basara 3: Utage|1|0%|0.9.0.0||
 |Sin & Punishment: Star Successor|1748|99%|0.7||
 |Sonic Colours|3546|36% - 93%|0.7||
 |Spectrobes: Origins|12963|88% - 100%|0.8.3.3|
@@ -113,6 +114,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Super Mario Galaxy 2|3159|99%|0.7||
 |Super Paper Mario|7397|60% - 99%|0.7||
 |Super Smash Bros. Brawl|22524|99%|0.9.0.0||
+|Super Swing Golf Season 2|0|0%|0.9.0.0||
 |Takt of Magic|3612|99%|0.7.6.2|[¹](#notes)|
 |Tales of Symphonia: Dawn of the New World|3972|19% - 22%|0.7.6.2|[¹](#notes)|
 |The Kore Gang|3286|35% - 92%|0.7.8.0||
