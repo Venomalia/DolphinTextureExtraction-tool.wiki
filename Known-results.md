@@ -7,16 +7,18 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Alien Hominid|1|0%|0.7.6.2||
 |Batman Vengeance|5|0%|0.8.2.6||
 |Beyond Good and Evil|0|0%|0.7||
+|Billy Hatcher and the Giant Egg|0|0%|0.9.0.0||
 |Donkey Konga|0|0%|0.7||
 |Donkey Konga 2|2205|97%|0.7||
 |Doshin the Giant|1992|84% - 98%|0.7||
-|Dragon Ball Z - Sagas|0|0%|0.7||
+|Dragon Ball Z - Sagas|0|0%|0.9.0.0||
 |F-ZERO GX||0%|0.7||||
-|Harvest Moon A Wonderful Life|4055|81%|0.7||
+|Final Fantasy Crystal Chronicles|0|0%|0.9.0.0||
+|Harvest Moon A Wonderful Life|4057|81% - 99%|0.9.0.0||
 |Kidou Senshi Gundam - Gundam vs. Z Gundam|43|48%|0.8.2.6||
 |Kirby Air Ride||0%|0.7||
 |LUIGI'S MANSION|2388|86% - 98%|0.7||
-|Mario Kart Double Dash!|2421|99%|0.7||
+|Mario Kart Double Dash!|2421|99%|0.9.0.0||
 |Mario Party 4|0|0%|0.7||
 |Mario Party 5|1580|52% - 94%|0.8.12.0||
 |Mario Party 6|3381|52% - 94%|0.8.12.0||
@@ -24,33 +26,43 @@ the number of textures refers only to the base textures without mipmaps, the num
 |MarioGolf Toadstool Tour||0%|0.8.9.0||
 |Metroid Prime 1|7511|99%|0.8.9.0||
 |Metroid Prime 2|0|0%|0.7||
-|Need for Speed - Carbon|0|0%|0.7||
-|Need for Speed - Underground|0|0%|0.7||
+|Need for Speed - Carbon|0|0%|0.9.0.0||
+|Need for Speed - Most Wanted|0|0%|0.9.0.0||
+|Need for Speed - Underground|0|0%|0.9.0.0||
+|Need for Speed - Underground 2|0|0%|0.9.0.0||
 |Odama|778|70% - 92%|0.7||
 |One Piece: Grand Adventure|0|0%|0.7.6.2||
 |Paper Mario: The Thousand-Year Door|9101|37% - 97%|0.7||
-|Pikmin 1|938|61% - 90%|0.8.4.0||
-|Pikmin 2|3080|100%|0.7||
+|Pikmin 1|938|61% - 90%|0.9.0.0||
+|Pikmin 2|3080|100%|0.9.0.0||
 |Pokemon Colosseum|0|0%|0.7||
 |Pokemon XD|0|0%|0.7||
 |Prince of Persia: Warrior Within|0|0%|0.7||
+|Serious Sam - Next Encounter|0|0%|0.9.0.0||
 |Shinseiki GPX Cyber Formula|9|0%|0.8.2.6||
 |Sonic Adventure DX|0|0%|0.8.2.6||
 |SoulCalibur 2||0%|0.7||
+|SpongeBob SquarePants - Lights, Camera, Pants!|0|0%|0.9.0.0||
 |Spyro: A Hero's Tail |2|0%|0.7.6.2||
 |Star Fox Adventures|0|0%|0.7.3||
-|Star Fox Assault|2924|94%|0.7.3||
-|Super Mario Strikers / Soccer|1173|49% - 87%|0.7.6.2||
-|Super Mario Sunshine|1824|91%|0.7||
+|Star Fox Assault|2926|94%|0.9.0.0||
+|Super Mario Strikers / Mario Smash Football|1173|49% - 87%|0.9.0.0||
+|Super Mario Sunshine|1827|96%|0.9.0.0||
 |Super Smash Bros Melee|0|0%|0.7||
+|Tak: The Great Juju Challenge|0|0%|0.9.0.0||
 |Tales of Symphonia|5070|97%|0.8.12.0|[¹](#notes)|
 |Tales of Symphonia(CD2)|5069|97%|0.8.12.0|[¹](#notes)|
+|Teenage Mutant Ninja Turtles|0|0%|0.9.0.0||
 |The Legend of Zelda Four Swords|1718|99%|0.7||
 |The Legend of Zelda The Wind Waker|4709|99%|0.7.3.1||
-|Tom Clancy's Splinter Cell|9|0%|0.7||
-|Tomb Raider - Legend|0|0%|0.7||
-|Tony Hawk's Pro Skater 4|0|0%|0.7||
-|Tony Hawk's Underground|0|0%|0.7||
+|The Legend of Zelda Twilight Princess|6362|99%|0.9.0.0||
+|The Simpsons - Hit & Run|1|0%|0.9.0.0||
+|Tom Clancy's Rainbow Six - Lockdown|9|0%|0.9.0.0||
+|Tom Clancy's Splinter Cell|9|0%|0.9.0.0||
+|Tom Clancy's Splinter Cell - Chaos Theory (CD1+2)|9+9|0%|0.9.0.0||
+|Tomb Raider - Legend|0|0%|0.9.0.0||
+|Tony Hawk's Pro Skater 4|0|0%|0.9.0.0||
+|Tony Hawk's Underground|0|0%|0.9.0.0||
 |Viewtiful Joe|118|0%|0.8.2.6||
 |Viewtiful Joe 2|0|0%|0.7.6.2||
 |Wario World|0|0%|0.7.6.2||
@@ -66,14 +78,15 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Castlevania Judgment|5656|50%|0.7||
 |Disaster Day of Crisis|4084|35% - 93%|0.8.3.3|[¹](#notes)|
 |Disney's Guilty Party|0|0%|0.7.3.1||
-|Donkey Kong Country Returns|6839|79% - 99%|0.8.9.0||
+|Donkey Kong Country Returns|6839|79% - 99%|0.9.0.0||
 |Donkey Kong Jungle Beat|1507|100%|0.7||
-|Dragon Ball Z - Budokai Tenkaichi 3|150|0%|0.7||
-|Driver - San Francisco|813|11%|0.7||
+|Dragon Ball - Revenge of King Piccolo|1065|54% - 89%|0.9.0.0||
+|Dragon Ball Z - Budokai Tenkaichi 3|150|0%|0.9.0.0||
+|Driver - San Francisco|814|13% - 43%|0.9.0.0||
 |Earth Seeker|1711|98%|0.7.8.0|[¹](#notes)|
 |Eledees / Elebits|2845|98%|0.7.3.0||
 |Fatal Frame IV|3827|99%|0.8.16.0||
-|Fifa 15 - Legacy Edition|183|4%|0.7||
+|Fifa 15 - Legacy Edition|262|2%|0.9.0.0||
 |Final Fantasy Crystal Chronicles - Crystal Bearers|2228|18% - 23%|0.8.3.3|[¹](#notes)|
 |Final Fantasy Crystal Chronicles - My Life As a Darklord|831|92%|0.7.3.0||
 |Final Fantasy Crystal Chronicles - My Life As a King|608|93%|0.7.3.0||
@@ -86,7 +99,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Link's Crossbow Training|3183|100%|0.7||
 |Little King's Story|4228|96%|0.7.9.0|[¹](#notes)|
 |Mario & Sonic at the London 2012 Olympic Games|5103|23% - 91%|0.7||
-|Mario Kart Wii|3399|97%|0.8.3.3||
+|Mario Kart Wii|3399|55%|0.9.0.0|[¹](#notes)|
 |Mario Party 8|2735|99%|0.8.12.0||
 |Mario Party 9|9826|100%|0.7||
 |Mario Strikers Charged Football|840|21%|0.7||
@@ -96,15 +109,15 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Monster Lab|0|0%|0.7.3.1||
 |Muramasa: The Demon Blade|222|2%|0.7.9.0||
 |Mushroom Men: the Spore Wars|2984|89% - 99%|0.8.9.0||
-|Need for Speed - Undercover|0|0%|0.7||
+|Need for Speed - Undercover|0|0%|0.9.0.0||
 |New SUPER MARIO BROS. Wii|2336|86% - 99%|0.7.6.0||
 |Night's Journey of Dreams|2554|43%|0.7||
 |Opoona|281|0%|0.7.3.0||
 |Pandora s Tower||0%|0.7||
 |Punch Out|?|0%|0.7||
 |Red Steel|953|5% - 26%|0.7.3.1||
-|Rune Factory Frontier|4107|99%|0.8.2.6||
-|Rune Factory Tides of Destiny|2038|99%|0.8.2.6||
+|Rune Factory Frontier|4107|99%|0.9.0.0||
+|Rune Factory Tides of Destiny|2038|99%|0.9.0.0||
 |Sengoku Basara 3: Utage|1|0%|0.9.0.0||
 |Sin & Punishment: Star Successor|1748|99%|0.7||
 |Sonic Colours|3546|36% - 93%|0.7||
@@ -113,16 +126,17 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Super Mario Galaxy 1|3483|99%|0.7||
 |Super Mario Galaxy 2|3159|99%|0.7||
 |Super Paper Mario|7397|60% - 99%|0.7||
-|Super Smash Bros. Brawl|22524|99%|0.9.0.0||
+|Super Smash Bros. Brawl|22530|99%|0.9.0.0||
 |Super Swing Golf Season 2|0|0%|0.9.0.0||
 |Takt of Magic|3612|99%|0.7.6.2|[¹](#notes)|
 |Tales of Symphonia: Dawn of the New World|3972|19% - 22%|0.7.6.2|[¹](#notes)|
 |The Kore Gang|3286|35% - 92%|0.7.8.0||
-|The Legend of Zelda Skyward Sword|6334|99%|0.7||
+|The Legend of Spyro - Dawn of the Dragon|185|0%|0.9.0.0||
+|The Legend of Zelda Skyward Sword|6382|43%|0.9.0.0|[¹](#notes)|
 |The Legend of Zelda Twilight Princess|6396|99%|0.7||
 |The Munchables|0|0%|0.7.3.1||
 |The Sky Crawlers: Innocent Aces|2408|69% - 97%|0.7.3.0||
-|Tony Hawk's Proving Ground|0|0%|0.7||
+|Tony Hawk's Proving Ground|154|0%|0.9.0.0||
 |Trauma Center - New Blood|831|31% - 78%|0.7.3.1||
 |WarioWare Smooth Moves|8482|96%|0.7||
 |Wii Party|7431|78% - 99%|0.7|
