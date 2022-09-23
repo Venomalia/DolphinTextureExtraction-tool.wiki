@@ -34,18 +34,18 @@ the number of textures refers only to the base textures without mipmaps, the num
 |One Piece: Grand Adventure|0|0%|0.7.6.2||
 |Paper Mario: The Thousand-Year Door|9101|37% - 97%|0.7||
 |Pikmin 1|938|61% - 90%|0.9.0.0||
-|Pikmin 2|3080|100%|0.9.0.0||
+|Pikmin 2|3085|100%|0.9.0.0|[¹](#notes)|
 |Pokemon Colosseum|0|0%|0.7||
 |Pokemon XD|0|0%|0.7||
 |Prince of Persia: Warrior Within|0|0%|0.7||
-|Serious Sam - Next Encounter|0|0%|0.9.0.0||
+|Serious Sam - Next Encounter|1|2%|0.9.0.0|[¹](#notes)|
 |Shinseiki GPX Cyber Formula|9|0%|0.8.2.6||
 |Sonic Adventure DX|0|0%|0.8.2.6||
 |SoulCalibur 2||0%|0.7||
 |SpongeBob SquarePants - Lights, Camera, Pants!|0|0%|0.9.0.0||
 |Spyro: A Hero's Tail |2|0%|0.7.6.2||
 |Star Fox Adventures|0|0%|0.7.3||
-|Star Fox Assault|2926|94%|0.9.0.0||
+|Star Fox Assault|3167|97%|0.9.0.0|[¹](#notes)|
 |Super Mario Strikers / Mario Smash Football|1173|49% - 87%|0.9.0.0||
 |Super Mario Sunshine|1827|96%|0.9.0.0||
 |Super Smash Bros Melee|0|0%|0.7||
@@ -80,9 +80,9 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Disney's Guilty Party|0|0%|0.7.3.1||
 |Donkey Kong Country Returns|6839|79% - 99%|0.9.0.0||
 |Donkey Kong Jungle Beat|1507|100%|0.7||
-|Dragon Ball - Revenge of King Piccolo|1065|54% - 89%|0.9.0.0||
+|Dragon Ball - Revenge of King Piccolo|2959|99%|0.9.0.0|[¹](#notes)|
 |Dragon Ball Z - Budokai Tenkaichi 3|150|0%|0.9.0.0||
-|Driver - San Francisco|814|13% - 43%|0.9.0.0||
+|Driver - San Francisco|2359|53%|0.9.0.0|[¹](#notes)|
 |Earth Seeker|1711|98%|0.7.8.0|[¹](#notes)|
 |Eledees / Elebits|2845|98%|0.7.3.0||
 |Fatal Frame IV|3827|99%|0.8.16.0||
@@ -109,7 +109,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Monster Lab|0|0%|0.7.3.1||
 |Muramasa: The Demon Blade|222|2%|0.7.9.0||
 |Mushroom Men: the Spore Wars|2984|89% - 99%|0.8.9.0||
-|Need for Speed - Undercover|0|0%|0.9.0.0||
+|Need for Speed - Undercover|89|0%|0.9.0.0|[¹](#notes)|
 |New SUPER MARIO BROS. Wii|2336|86% - 99%|0.7.6.0||
 |Night's Journey of Dreams|2554|43%|0.7||
 |Opoona|281|0%|0.7.3.0||
