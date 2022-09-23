@@ -50,8 +50,8 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Super Mario Sunshine|1827|96%|0.9.0.0||
 |Super Smash Bros Melee|0|0%|0.7||
 |Tak: The Great Juju Challenge|0|0%|0.9.0.0||
-|Tales of Symphonia|3314|97%|0.8.12.0|[¹](#notes)|
-|Tales of Symphonia(CD2)|3313|97%|0.8.12.0|[¹](#notes)|
+|Tales of Symphonia|3314|90% - 100%|0.9.0.0|[¹](#notes)|
+|Tales of Symphonia(CD2)|3313|90% - 100%|0.9.0.0|[¹](#notes)|
 |Teenage Mutant Ninja Turtles|0|0%|0.9.0.0||
 |The Legend of Zelda Four Swords|1718|99%|0.7||
 |The Legend of Zelda The Wind Waker|4709|99%|0.7.3.1||
