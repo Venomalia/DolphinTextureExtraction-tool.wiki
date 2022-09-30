@@ -40,7 +40,8 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Prince of Persia: Warrior Within|0|0%|0.7||
 |Serious Sam - Next Encounter|1|2%|0.9.0.0|[¹](#notes)|
 |Shinseiki GPX Cyber Formula|9|0%|0.8.2.6||
-|Sonic Adventure DX|0|0%|0.8.2.6||
+|Sonic Adventure DX|13435|74% - 99%|0.9.8.9||
+|Sonic Adventure 2|29|0%|0.9.8.9||
 |SoulCalibur 2||0%|0.7||
 |SpongeBob SquarePants - Lights, Camera, Pants!|0|0%|0.9.0.0||
 |Spyro: A Hero's Tail |2|0%|0.7.6.2||
@@ -121,7 +122,9 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Rune Factory Tides of Destiny|2038|99%|0.9.0.0||
 |Sengoku Basara 3: Utage|1|0%|0.9.0.0||
 |Sin & Punishment: Star Successor|1748|99%|0.7||
+|Sonic and the Black Knight|678|74% - 99%|0.9.8.9||
 |Sonic Colours|3546|36% - 93%|0.7||
+|Sonic Unleashed|9051|99%|0.9.8.9||
 |Spectrobes: Origins|12963|88% - 100%|0.8.3.3|
 |Star Wars: The Force Unleashed|4618|98%|0.7.5.0||
 |Super Mario Galaxy 1|3483|99%|0.7||
