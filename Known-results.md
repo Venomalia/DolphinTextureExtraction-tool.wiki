@@ -125,6 +125,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Sonic and the Black Knight|678|74% - 99%|0.9.8.9||
 |Sonic Colours|3546|36% - 93%|0.7||
 |Sonic Unleashed|9051|99%|0.9.8.9||
+|Sonic and the Secret Rings|244|7%|0.9.8.9||
 |Spectrobes: Origins|12963|88% - 100%|0.8.3.3|
 |Star Wars: The Force Unleashed|4618|98%|0.7.5.0||
 |Super Mario Galaxy 1|3483|99%|0.7||
