@@ -122,8 +122,8 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Rune Factory Tides of Destiny|2038|99%|0.9.0.0||
 |Sengoku Basara 3: Utage|1|0%|0.9.0.0||
 |Sin & Punishment: Star Successor|1748|99%|0.7||
-|Sonic and the Black Knight|678|74% - 99%|0.9.8.9||
-|Sonic Colours|3546|36% - 93%|0.7||
+|Sonic and the Black Knight|3128|99%|0.9.14.13||
+|Sonic Colours|3547|99%|0.9.14.13||
 |Sonic Unleashed|9051|99%|0.9.8.9||
 |Sonic and the Secret Rings|244|7%|0.9.8.9||
 |Spectrobes: Origins|12963|88% - 100%|0.8.3.3|
