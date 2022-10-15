@@ -97,7 +97,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Fragile Dreams: Farewell Ruins of the Moon|262|0%|0.7.9.0||
 |Ghostbusters: the Video Game|2137|87% - 99%|0.8.9.0||
 |Go Vacation|8102|37% - 95%|0.7.8.0|[¹](#notes)|
-|Harvest Moon: Animal Parade|2856|40% - 93%|0.9.0.0||
+|Harvest Moon: Animal Parade|6347|95%|0.9.14.13||
 |Link's Crossbow Training|3183|100%|0.7||
 |Little King's Story|4228|96%|0.7.9.0|[¹](#notes)|
 |Mario & Sonic at the London 2012 Olympic Games|5103|23% - 91%|0.7||
