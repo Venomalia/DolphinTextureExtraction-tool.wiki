@@ -108,6 +108,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Metroid Prime 3|0|0%|0.7||
 |Metroid Prime Trilogy|0|0%|0.7.6.0||
 |Metroid: Other M|14000|34% - 98%|0.7||
+|Mobile Suit Gundam MS Sensen 0079|2280|51%|0.9.14.13||
 |Monster Lab|0|0%|0.7.3.1||
 |Muramasa: The Demon Blade|222|2%|0.7.9.0||
 |Mushroom Men: the Spore Wars|2984|89% - 99%|0.8.9.0||
