@@ -17,7 +17,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Harvest Moon A Wonderful Life|4057|81% - 99%|0.9.0.0||
 |Kidou Senshi Gundam - Gundam vs. Z Gundam|43|48%|0.8.2.6||
 |Kirby Air Ride||0%|0.7||
-|LUIGI'S MANSION|2388|86% - 98%|0.7||
+|LUIGI'S MANSION|3624|82%|0.9.15.15||
 |Mario Kart Double Dash!|2421|99%|0.9.0.0||
 |Mario Party 4|0|0%|0.7||
 |Mario Party 5|1580|52% - 94%|0.8.12.0||
