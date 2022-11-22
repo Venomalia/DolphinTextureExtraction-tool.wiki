@@ -19,10 +19,10 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Kirby Air Ride||0%|0.7||
 |LUIGI'S MANSION|3624|82%|0.9.15.15||
 |Mario Kart Double Dash!|2421|99%|0.9.0.0||
-|Mario Party 4|0|0%|0.7||
-|Mario Party 5|1580|52% - 94%|0.8.12.0||
-|Mario Party 6|3381|52% - 94%|0.8.12.0||
-|Mario Party 7|2317|60% - 96%|0.8.12.0||
+|Mario Party 4|5375|97%|0.9.17.18||
+|Mario Party 5|7420|96%|0.9.17.18||
+|Mario Party 6|9220|89% - 100%|0.9.17.18||
+|Mario Party 7|7932|90% - 100%|0.9.17.18||
 |MarioGolf Toadstool Tour||0%|0.8.9.0||
 |Metroid Prime 1|7511|99%|0.8.9.0||
 |Metroid Prime 2|0|0%|0.7||
