@@ -56,7 +56,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Tales of Symphonia(CD2)|3313|90% - 100%|0.9.0.0|[¹](#notes)|
 |Teenage Mutant Ninja Turtles|0|0%|0.9.0.0||
 |The Legend of Zelda Four Swords|1350|99%|1.0.0.0||
-|The Legend of Zelda The Wind Waker|4365|99%|0.7.3.1||
+|The Legend of Zelda The Wind Waker|4365|99%|1.0.0.0||
 |The Legend of Zelda Twilight Princess|6364|99%|1.0.0.0||
 |The Simpsons - Hit & Run|1|0%|0.9.0.0||
 |Tom Clancy's Rainbow Six - Lockdown|9|0%|0.9.0.0||
