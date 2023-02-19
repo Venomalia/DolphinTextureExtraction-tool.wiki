@@ -12,7 +12,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Donkey Konga 2|2205|97%|0.7||
 |Doshin the Giant|1992|84% - 98%|0.7||
 |Dragon Ball Z - Sagas|0|0%|0.9.0.0||
-|F-ZERO GX||0%|0.7||||
+|F-ZERO GX|4152|21%|1.0.0.0||||
 |Final Fantasy Crystal Chronicles|0|0%|0.9.0.0||
 |Harvest Moon A Wonderful Life|4057|81% - 99%|0.9.0.0||
 |Kidou Senshi Gundam - Gundam vs. Z Gundam|43|48%|0.8.2.6||
@@ -32,6 +32,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Need for Speed - Underground 2|0|0%|0.9.0.0||
 |Odama|778|70% - 92%|0.7||
 |One Piece: Grand Adventure|0|0%|0.7.6.2||
+|phantasy star online episode I & II|7195|37% - 97%|1.0.0.0||
 |Paper Mario: The Thousand-Year Door|9101|37% - 97%|0.7||
 |Pikmin 1|938|61% - 90%|0.9.0.0||
 |Pikmin 2|3085|100%|0.9.0.0|[¹](#notes)|
@@ -41,7 +42,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Serious Sam - Next Encounter|1|2%|0.9.0.0|[¹](#notes)|
 |Shinseiki GPX Cyber Formula|9|0%|0.8.2.6||
 |Sonic Adventure DX|13435|74% - 99%|0.9.8.9||
-|Sonic Adventure 2|29|0%|0.9.8.9||
+|Sonic Adventure 2 Battle|7195|61% - 98%|1.0.0.0||
 |SoulCalibur 2||0%|0.7||
 |SpongeBob SquarePants - Lights, Camera, Pants!|0|0%|0.9.0.0||
 |Spyro: A Hero's Tail |2|0%|0.7.6.2||
@@ -54,9 +55,9 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Tales of Symphonia|3314|90% - 100%|0.9.0.0|[¹](#notes)|
 |Tales of Symphonia(CD2)|3313|90% - 100%|0.9.0.0|[¹](#notes)|
 |Teenage Mutant Ninja Turtles|0|0%|0.9.0.0||
-|The Legend of Zelda Four Swords|1718|99%|0.7||
-|The Legend of Zelda The Wind Waker|4709|99%|0.7.3.1||
-|The Legend of Zelda Twilight Princess|6362|99%|0.9.0.0||
+|The Legend of Zelda Four Swords|1350|99%|1.0.0.0||
+|The Legend of Zelda The Wind Waker|4365|99%|0.7.3.1||
+|The Legend of Zelda Twilight Princess|6364|99%|1.0.0.0||
 |The Simpsons - Hit & Run|1|0%|0.9.0.0||
 |Tom Clancy's Rainbow Six - Lockdown|9|0%|0.9.0.0||
 |Tom Clancy's Splinter Cell|9|0%|0.9.0.0||
@@ -96,7 +97,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Fishing Resort|5981|90% - 100%|0.7.3.0||
 |Fragile Dreams: Farewell Ruins of the Moon|262|0%|0.7.9.0||
 |Ghostbusters: the Video Game|2137|87% - 99%|0.8.9.0||
-|Go Vacation|8102|37% - 95%|0.7.8.0|[¹](#notes)|
+|Go Vacation|14677|37% - 93%|1.0.0.0|[¹](#notes)|
 |Harvest Moon: Animal Parade|6347|95%|0.9.14.13||
 |Link's Crossbow Training|3183|100%|0.7||
 |Little King's Story|4228|96%|0.7.9.0|[¹](#notes)|
@@ -113,7 +114,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Muramasa: The Demon Blade|222|2%|0.7.9.0||
 |Mushroom Men: the Spore Wars|2984|89% - 99%|0.8.9.0||
 |Need for Speed - Undercover|89|0%|0.9.0.0|[¹](#notes)|
-|New SUPER MARIO BROS. Wii|2336|86% - 99%|0.7.6.0||
+|New SUPER MARIO BROS. Wii|2348|86% - 99%|1.0.0.0||
 |Night's Journey of Dreams|2554|43%|0.7||
 |Opoona|281|0%|0.7.3.0||
 |Pandora s Tower||0%|0.7||
@@ -124,8 +125,8 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Sengoku Basara 3: Utage|1|0%|0.9.0.0||
 |Sin & Punishment: Star Successor|1748|99%|0.7||
 |Sonic and the Black Knight|3128|99%|0.9.14.13||
-|Sonic Colours|3547|99%|0.9.14.13||
-|Sonic Unleashed|9051|99%|0.9.8.9||
+|Sonic Colours|3547|99%|1.0.0.0||
+|Sonic Unleashed|9045|99%|1.0.0.0||
 |Sonic and the Secret Rings|244|7%|0.9.8.9||
 |Spectrobes: Origins|12963|88% - 100%|0.8.3.3|
 |Star Wars: The Force Unleashed|4618|98%|0.7.5.0||
