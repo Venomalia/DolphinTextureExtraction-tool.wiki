@@ -90,8 +90,6 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Fatal Frame IV|3827|99%|0.8.16.0||
 |Fifa 15 - Legacy Edition|262|2%|0.9.0.0||
 |Final Fantasy Crystal Chronicles - Crystal Bearers|2228|18% - 23%|0.8.3.3|[¹](#notes)|
-|Final Fantasy Crystal Chronicles - My Life As a Darklord|831|92%|0.7.3.0||
-|Final Fantasy Crystal Chronicles - My Life As a King|608|93%|0.7.3.0||
 |Final Fantasy Fables Chocobo's Dungeon|5084|87%|0.7.8.0||
 |Fire Emblem: Radiant Dawn|15365|97%|0.8.16.0||
 |Fishing Resort|5981|90% - 100%|0.7.3.0||
@@ -151,6 +149,13 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Wii Sports|1212|100%|0.7|
 |Xenoblade Chronicles|14781|98%|0.8.3.3|[¹](#notes)|
 |Zack and Wiki: Quest for Barbaros' Treasure|4533|34% - 58%|0.7.1||
+
+## Wiiware
+|Game|Tex.|Rate|Ver.|Info|
+|----|--|---|---|---|
+|Bomberman Blast|1611|98%|1.0.2.1||
+|Final Fantasy Crystal Chronicles - My Life As a Darklord|831|92%|0.7.3.0||
+|Final Fantasy Crystal Chronicles - My Life As a King|608|93%|0.7.3.0||
 
 ## Notes
 1. set **Force** extract textures from unknown formats to `true`.
