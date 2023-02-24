@@ -1,4 +1,8 @@
 the number of textures refers only to the base textures without mipmaps, the number of base textures varies greatly depending on the version. usually Pal versions have the most textures.
+### Contents
+- [GameCube](#gamecube)
+- [Wii](#wii)
+- [WiiWare](#wiiware)
 
 ## GameCube
 |Game|Tex.|Rate|Ver.|Info|
@@ -150,7 +154,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Xenoblade Chronicles|14781|98%|0.8.3.3|[¹](#notes)|
 |Zack and Wiki: Quest for Barbaros' Treasure|4533|34% - 58%|0.7.1||
 
-## Wiiware
+## WiiWare
 |Game|Tex.|Rate|Ver.|Info|
 |----|--|---|---|---|
 |Bomberman Blast|1611|98%|1.0.2.1||
