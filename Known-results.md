@@ -1,4 +1,5 @@
-the number of textures refers only to the base textures without mipmaps, the number of base textures varies greatly depending on the version. usually Pal versions have the most textures.
+The number of textures refers only to the base textures without mipmaps, the number of base textures varies greatly depending on the version. Usually Pal versions have the most textures.
+
 ### Contents
 - [GameCube](#gamecube)
 - [Wii](#wii)
@@ -40,7 +41,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Paper Mario: The Thousand-Year Door|9101|37% - 97%|0.7||
 |Pikmin 1|938|61% - 90%|0.9.0.0||
 |Pikmin 2|3085|100%|0.9.0.0|[¹](#notes)|
-|Pitfall: The Lost Expedition|2264|100%|>1.1.2.0||
+|Pitfall: The Lost Expedition|2262|100%|>1.1.2.0|[<sup>2</sup>](#notes)|
 |Pokemon Colosseum|0|0%|0.7||
 |Pokemon XD|0|0%|0.7||
 |Prince of Persia: Warrior Within|0|0%|0.7||
@@ -121,7 +122,7 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Night's Journey of Dreams|2554|43%|0.7||
 |Opoona|281|0%|0.7.3.0||
 |Pandora s Tower||0%|0.7||
-|Pitfall: The Big Adventure|4498|100%|>1.1.2.0||
+|Pitfall: The Big Adventure|4498|100%|>1.1.2.0|[<sup>2</sup>](#notes)|
 |Punch Out|?|0%|0.7||
 |Red Steel|953|5% - 26%|0.7.3.1||
 |Rune Factory Frontier|4107|99%|0.9.0.0||
@@ -164,4 +165,5 @@ the number of textures refers only to the base textures without mipmaps, the num
 |Final Fantasy Crystal Chronicles - My Life As a King|608|93%|0.7.3.0||
 
 ## Notes
-1. set **Force** extract textures from unknown formats to `true`.
+1. Set **Force** extract textures from unknown formats to `true`.
+2. Textures are only found in `textures.arc` and `f_textur.arc`. Trying to extract anything else will result in errors.
