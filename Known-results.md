@@ -85,6 +85,7 @@ The number of textures refers only to the base textures without mipmaps, the num
 :------------------------------------|--|:--------:|:----------:|:---------:|:------------
  **Animal Crossing Wii**             |🇪🇺| 2172      | 62%        | 0.7       |             
  **Arc Rise Fantasia**               |🇪🇺| 7840      | 100%       | 0.7.9.1   | [¹](#notes) 
+ **Bleach: Shattered Blade**         |🇺🇸| 1595      | 35% - 84%  | 1.5.1.527 |                      
  **Boom Blox**                       |🇺🇸| 10        | 0%         | 0.7.3.1   |             
  **Boom Street / Fortune Street**    |🇪🇺| 4856      | 100%       | 0.7       |             
  **Captain Rainbow**                 |🇯🇵| 3132      | 97%        | 0.7.3.0   |             
