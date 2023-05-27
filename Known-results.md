@@ -1,4 +1,4 @@
-The number of textures refers only to the base textures without mipmaps, the number of base textures varies greatly depending on the version. Usually Pal versions have the most textures.
+The number of textures refers only to the base textures without mipmaps, the number of base textures varies depending on the region.
 
 ### Contents
 - [GameCube](#gamecube)
@@ -38,8 +38,8 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Need for Speed - Underground 2**  |🇪🇺| 0        | 0%         | 0.9.0.0   |             
  **Odama**                           |🇪🇺| 778      | 70% - 92%  | 0.7       |             
  **One Piece: Grand Adventure**      |🇪🇺| 0        | 0%         | 0.7.6.2   |             
- **phantasy star online<br>episode I & II** |🇪🇺| 7195     | 37% - 97%  | 1.0.0.0   |             
- **Paper Mario: The<br>Thousand-Year Door** |🇪🇺| 9101     | 37% - 97%  | 0.7       |             
+ **phantasy star online<br>episode I & II** |🇪🇺| 7169     | 37% - 97%  | 1.5.1   |             
+ **Paper Mario: The<br>Thousand-Year Door** |🇪🇺| 9106     | 37% - 97%  | 1.5.1   |             
  **Pikmin 1**                        |🇪🇺| 938      | 61% - 90%  | 0.9.0.0   |             
  **Pikmin 2**                        |🇪🇺| 3085     | 100%       | 0.9.0.0   | [¹](#notes) 
  **Pitfall: The Lost Expedition**    |🇺🇸| 2264     | 8% - 56%   | 1.1.2.0   |             
@@ -56,7 +56,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Star Fox Adventures**             |🇪🇺| 0        | 0%         | 1.5.0     |             
  **Star Fox Assault**                |🇪🇺| 3167     | 97%        | 0.9.0.0   | [¹](#notes) 
  **Super Mario Strikers /<br>Mario Smash Football** |🇪🇺| 1173     | 49% - 87%  | 0.9.0.0   |             
- **Super Mario Sunshine**            |🇪🇺| 1851     | 97%        | 1.5.0     |             
+ **Super Mario Sunshine**            |🇪🇺| 1851     | 97%        | 1.5.1     |             
  **Super Smash Bros Melee**          |🇪🇺| 0        | 0%         | 0.7       |             
  **Tak: The Great Juju Challenge**   |🇪🇺| 0        | 0%         | 0.9.0.0   |             
  **Tales of Symphonia**              |🇪🇺| 3447     | ~95% | 1.4.13.513 | [¹](#notes) 
@@ -105,17 +105,17 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Fishing Resort**                  |🇺🇸| 5981  | 90% - 100% | 0.7.3.0   |             
  **Fragile Dreams:<br>Farewell Ruins Of The Moon**         |🇪🇺| 262   | 0%         | 0.7.9.0   |             
  **Ghostbusters: The Video Game**    |🇺🇸| 2137  | 87% - 99%  | 0.8.9.0   |             
- **Go Vacation**                     |🇺🇸| 14677 | 37% - 93%  | 1.0.0.0   | [¹](#notes) 
+ **Go Vacation**                     |🇺🇸| 14915 | 38% - 98%  | 1.5.1     |
  **Harvest Moon: Animal Parade**     |🇪🇺| 6347  | 95%        | 0.9.14.13 |             
  **Link'S Crossbow Training**        |🇪🇺| 3183  | 100%       | 0.7       |             
  **Little King'S Story**             |🇺🇸| 4228  | 96%        | 0.7.9.0   | [¹](#notes) 
  **Mario & Sonic At The<br>London 2012 Olympic Games**     |🇪🇺| 5103  | 23% - 91%  | 0.7       |             
  **Mario Kart Wii**                  |🇪🇺| 3399  | 55%        | 0.9.0.0   | [¹](#notes) 
  **Mario Party 8**                   |🇪🇺| 2735  | 99%        | 0.8.12.0  |             
- **Mario Party 9**                   |🇪🇺| 9826  | 100%       | 0.7       |             
+ **Mario Party 9**                   |🇪🇺| 9836  | 100%       | 1.5.1     |             
  **Mario Strikers Charged Football** |🇪🇺| 840   | 21%        | 0.7       |            
  **Metroid Prime Trilogy**           |🇪🇺| 23056 | 99%        | 1.5.0     |             
- **Metroid: Other M**                |🇪🇺| 14000 | 34% - 98%  | 0.7       |             
+ **Metroid: Other M**                |🇪🇺| 14193 | 98%        | 1.5.1     |             
  **Mobile Suit Gundam MS Sensen 0079**|🇯🇵| 2280  | 51%        | 0.9.14.13 |             
  **Monster Lab**                     |🇺🇸| 0     | 0%         | 0.7.3.1   |             
  **Muramasa: The Demon Blade**       |🇪🇺| 222   | 2%         | 0.7.9.0   |             
@@ -128,19 +128,19 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Pitfall: The Big Adventure**      |🇺🇸| 2440  | 7% - 31%   | >1.1.2.0  |             
  **Punch Out**                       |🇪🇺| ?     | 0%         | 0.7       |             
  **Red Steel**                       |🇪🇺| 953   | 5% - 26%   | 0.7.3.1   |             
- **Rune Factory Frontier**           |🇺🇸| 4107  | 99%        | 0.9.0.0   |             
+ **Rune Factory Frontier**           |🇪🇺| 4123  | 99%        | 1.5.1     |             
  **Rune Factory Tides Of Destiny**   |🇺🇸| 2038  | 99%        | 0.9.0.0   |             
  **Sengoku Basara 3: Utage**         |🇯🇵| 1     | 0%         | 0.9.0.0   |             
  **Sin & Punishment: Star Successor**|🇺🇸| 1748  | 99%        | 0.7       |             
  **Sonic And The Black Knight**      |🇪🇺| 3141  | 99%        | 1.5.0     |             
- **Sonic Colours**                   |🇪🇺| 3547  | 99%        | 1.0.0.0   |             
- **Sonic Unleashed**                 |🇪🇺| 9680  | 97%        | 1.5.0   |             
+ **Sonic Colours**                   |🇪🇺| 3684  | 99%        | 1.5.1     |             
+ **Sonic Unleashed**                 |🇪🇺| 9680  | 97%        | 1.5.0     |             
  **Sonic And The Secret Rings**      |🇪🇺| 244   | 7%         | 0.9.8.9   |             
  **Spectrobes: Origins**             |🇺🇸| 12963 | 88% - 100% | 0.8.3.3   |             
  **Star Wars: The Force Unleashed**  |🇺🇸| 4618  | 98%        | 0.7.5.0   |             
  **Super Mario Galaxy 1**            |🇪🇺| 3541  | 100%       | 1.5.0     |             
  **Super Mario Galaxy 2**            |🇪🇺| 3208  | 99%        | 1.5.0     |             
- **Super Paper Mario**               |🇪🇺| 7397  | 60% - 99%  | 0.7       |             
+ **Super Paper Mario**               |🇪🇺| 9380  | 89% - 100% | 1.5.1     |             
  **Super Smash Bros. Brawl**         |🇪🇺| 22530 | 99%        | 0.9.0.0   |             
  **Super Swing Golf Season 2**       |🇺🇸| 0     | 0%         | 0.9.0.0   |             
  **Takt Of Magic**                   |🇯🇵| 3612  | 99%        | 0.7.6.2   | [¹](#notes) 
@@ -155,7 +155,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Trauma Center - New Blood**       |🇺🇸| 831   | 31% - 78%  | 0.7.3.1   |             
  **WarioWare Smooth Moves**          |🇪🇺| 8482  | 96%        | 0.7       |             
  **Wii Party**                       |🇪🇺| 7431  | 78% - 99%  | 0.7       |             
- **Wii Sports Resort**               |🇪🇺| 2590  | 99%        | 0.7       |             
+ **Wii Sports Resort**               |🇪🇺| 2600  | 99%        | 1.5.1     |             
  **Wii Sports**                      |🇪🇺| 1212  | 100%       | 0.7       |             
  **Xenoblade Chronicles**            |🇪🇺| 14781 | 98%        | 0.8.3.3   | [¹](#notes) 
  **Zack And Wiki:<br>Quest For Barbaros' Treasure**|🇪🇺| 4533  | 34% - 58%  | 0.7.1     |             
