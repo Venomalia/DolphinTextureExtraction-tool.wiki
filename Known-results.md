@@ -45,7 +45,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Pikmin 2**                        |🇪🇺| 3085     | 100%       | 0.9.0.0   | [¹](#notes) 
  **Pitfall: The Lost Expedition**    |🇺🇸| 2264     | 8% - 56%   | 1.1.2.0   |             
  **Pokemon Colosseum**               |🇪🇺| 2530     | 99%        | 1.5.0     |             
- **Pokemon XD**                      |🇪🇺| 7480     | 0%         | 1.5.0     |             
+ **Pokemon XD**                      |🇪🇺| 7480     | 99%        | 1.5.0     |             
  **Prince of Persia:<br>Warrior Within** |🇪🇺| 0        | 0%         | 0.7       |             
  **Serious Sam - Next Encounter**    |🇪🇺| 1        | 2%         | 0.9.0.0   | [¹](#notes) 
  **Shinseiki GPX Cyber Formula**     |🇯🇵| 9        | 0%         | 0.8.2.6   |             
