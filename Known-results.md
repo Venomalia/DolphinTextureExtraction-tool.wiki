@@ -90,7 +90,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Boom Street / Fortune Street**    |🇪🇺| 4856      | 100%       | 0.7       |             
  **Captain Rainbow**                 |🇯🇵| 3132      | 97%        | 0.7.3.0   |             
  **Castlevania Judgment**            |🇪🇺| 5656      | 50%        | 0.7       |             
- **Disaster Day Of Crisis**          |🇺🇸| 4084      | 35% - 93%  | 0.8.3.3   | [¹](#notes) 
+ **Disaster Day Of Crisis**          |🇪🇺| 4084      | 35% - 93%  | 0.8.3.3   | [¹](#notes) 
  **Disney'S Guilty Party**           |🇺🇸| 0         | 0%         | 0.7.3.1   |             
  **Donkey Kong Country Returns**     |🇪🇺| 6845      | 79% - 99%  | 1.5.0     |             
  **Donkey Kong Jungle Beat**         |🇪🇺| 1507      | 100%       | 0.7       |             
