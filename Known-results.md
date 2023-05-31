@@ -97,7 +97,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Dragon Ball -<br>Revenge Of King Piccolo**|🇪🇺| 2959  | 99%        | 0.9.0.0   | [¹](#notes) 
  **Dragon Ball Z -<br>Budokai Tenkaichi 3**|🇪🇺| 150   | 0%         | 0.9.0.0   |             
  **Driver - San Francisco**          |🇪🇺| 2359      | 53%        | 0.9.0.0   | [¹](#notes) 
- **Earth Seeker**                    |🇪🇺| 1711      | 98%        | 0.7.8.0   | [¹](#notes) 
+ **Earth Seeker**                    |🇯🇵| 1711      | 98%        | 0.7.8.0   | [¹](#notes) 
  **Eledees / Elebits**               |🇪🇺| 2845      | 98%        | 0.7.3.0   |             
  **Fatal Frame IV**                  |🇯🇵| 3827      | 99%        | 0.8.16.0  |             
  **Fifa 15 - Legacy Edition**        |🇪🇺| 262   | 2%         | 0.9.0.0   |             
@@ -108,8 +108,8 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Fragile Dreams:<br>Farewell Ruins Of The Moon**         |🇪🇺| 262   | 0%         | 0.7.9.0   |             
  **Ghostbusters: The Video Game**    |🇺🇸| 2137  | 87% - 99%  | 0.8.9.0   |             
  **Go Vacation**                     |🇺🇸| 14915 | 38% - 98%  | 1.5.1     |
- **Harvest Moon: Animal Parade**     |🇪🇺| 6347  | 95%        | 0.9.14.13 |             
- **Link'S Crossbow Training**        |🇪🇺| 3183  | 100%       | 0.7       |             
+ **Harvest Moon: Animal Parade**     |🇺🇸| 6347  | 95%        | 0.9.14.13 |             
+ **Link'S Crossbow Training**        |🇺🇸| 3183  | 100%       | 0.7       |             
  **Little King'S Story**             |🇺🇸| 4228  | 96%        | 0.7.9.0   | [¹](#notes) 
  **Mario & Sonic At The<br>London 2012 Olympic Games**     |🇪🇺| 5103  | 23% - 91%  | 0.7       |             
  **Mario Kart Wii**                  |🇪🇺| 3399  | 55%        | 0.9.0.0   | [¹](#notes) 
@@ -124,8 +124,8 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Mushroom Men: The Spore Wars**    |🇺🇸| 2984  | 89% - 99%  | 0.8.9.0   |             
  **Need For Speed - Undercover**     |🇪🇺| 89    | 0%         | 0.9.0.0   | [¹](#notes) 
  **New SUPER MARIO BROS. Wii**       |🇪🇺| 2348  | 86% - 99%  | 1.0.0.0   |             
- **Night'S Journey Of Dreams**       |🇪🇺| 2554  | 43%        | 0.7       |             
- **Opoona**                          |🇪🇺| 281   | 0%         | 0.7.3.0   |             
+ **Night'S Journey Of Dreams**       |🇺🇸| 2554  | 43%        | 0.7       |             
+ **Opoona**                          |🇺🇸| 281   | 0%         | 0.7.3.0   |             
  **Pandora S Tower**                 |🇪🇺|       | 0%         | 0.7       |             
  **Pitfall: The Big Adventure**      |🇺🇸| 2440  | 7% - 31%   | >1.1.2.0  |             
  **Punch Out**                       |🇪🇺| ?     | 0%         | 0.7       |             
@@ -152,7 +152,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **The Legend Of Zelda Skyward Sword**|🇪🇺| 6382  | 43%        | 0.9.0.0   | [¹](#notes) 
  **The Legend Of<br>Zelda Twilight Princess**|🇪🇺| 6396  | 99%        | 0.7       | Some textures are corrupted  
  **The Munchables**                  |🇺🇸| 0     | 0%         | 0.7.3.1   |             
- **The Sky Crawlers: Innocent Aces** |🇪🇺| 2408  | 69% - 97%  | 0.7.3.0   |             
+ **The Sky Crawlers: Innocent Aces** |🇺🇸| 2408  | 69% - 97%  | 0.7.3.0   |             
  **Tony Hawk'S Proving Ground**      |🇪🇺| 154   | 0%         | 0.9.0.0   |             
  **Trauma Center - New Blood**       |🇺🇸| 831   | 31% - 78%  | 0.7.3.1   |             
  **WarioWare Smooth Moves**          |🇪🇺| 8482  | 96%        | 0.7       |             
