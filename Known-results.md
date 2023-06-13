@@ -131,6 +131,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Punch Out**                       |🇪🇺| ?     | 0%         | 0.7       |             
  **Red Steel**                       |🇪🇺| 953   | 5% - 26%   | 0.7.3.1   |             
  **Rune Factory Frontier**           |🇪🇺| 4123  | 99%        | 1.5.1     |             
+ **Rune Factory Frontier**           |🇺🇸| 3606  | 75%        | 1.5.4     |             
  **Rune Factory Tides Of Destiny**   |🇺🇸| 2038  | 99%        | 0.9.0.0   |             
  **Sengoku Basara 3: Utage**         |🇯🇵| 1     | 0%         | 0.9.0.0   |             
  **Sin & Punishment: Star Successor**|🇺🇸| 1748  | 99%        | 0.7       |             
