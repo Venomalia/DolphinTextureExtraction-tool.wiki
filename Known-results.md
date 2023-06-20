@@ -11,10 +11,11 @@ The number of textures refers only to the base textures without mipmaps, the num
 :------------------------------------|--|:--------:|:----------:|:---------:|:------------
  **007 Nightfire**                   |🇩🇪| 11       | 0%         | 0.8.2.6   |             
  **Alien Hominid**                   |🇪🇺| 1        | 0%         | 0.7.6.2   |             
- **Baldur's Gate Dark Alliance**     |US| 4        | 0%         | 1.5.1.527 |  
+ **Baldur's Gate Dark Alliance**     |🇺🇸| 4        | 0%         | 1.5.1.527 |  
  **Batman Vengeance**                |🇪🇺| 5        | 0%         | 0.8.2.6   |             
  **Beyond Good and Evil**            |🇪🇺| 0        | 0%         | 0.7       |             
  **Billy Hatcher and the Giant Egg** |🇪🇺| 0        | 0%         | 0.9.0.0   |             
+ **Dancing Stage Mario Mix**         |🇪🇺| 3397     | 84% - 99%  | 1.5.10    |             
  **Donkey Konga**                    |🇪🇺| 0        | 0%         | 0.7       |             
  **Donkey Konga 2**                  |🇪🇺| 2205     | 97%        | 0.7       |             
  **Doshin the Giant**                |🇪🇺| 1992     | 84% - 98%  | 0.7       |             
@@ -45,9 +46,9 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Pikmin 2**                        |🇪🇺| 3085     | 100%       | 0.9.0.0   | [¹](#notes) 
  **Pitfall: The Lost Expedition**    |🇺🇸| 2264     | 8% - 56%   | 1.1.2.0   |             
  **Pokemon Colosseum**               |🇪🇺| 2530     | 99%        | 1.5.0     |
- **Pokemon Colosseum**               |US| 2426     | 98%        | 1.5.10    |             
+ **Pokemon Colosseum**               |🇺🇸| 2426     | 98%        | 1.5.10    |             
  **Pokemon XD**                      |🇪🇺| 7480     | 99%        | 1.5.0     |
- **Pokemon XD**                      |US| 7359    | 99%        | 1.5.10     |             
+ **Pokemon XD**                      |🇺🇸| 7359    | 99%        | 1.5.10     |             
  **Prince of Persia:<br>Warrior Within** |🇪🇺| 0        | 0%         | 0.7       |             
  **Serious Sam - Next Encounter**    |🇪🇺| 1        | 2%         | 0.9.0.0   | [¹](#notes) 
  **Shinseiki GPX Cyber Formula**     |🇯🇵| 9        | 0%         | 0.8.2.6   |             
