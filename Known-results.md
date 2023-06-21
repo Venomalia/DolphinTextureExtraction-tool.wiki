@@ -25,7 +25,8 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Harvest Moon A Wonderful Life**   |🇩🇪| 4057     | 81% - 99%  | 0.9.0.0   |             
  **Kidou Senshi Gundam<br>Gundam vs. Z Gundam**|🇯🇵| 43       | 48%        | 0.8.2.6   |             
  **Kirby Air Ride**                  |🇪🇺|0         | 0%         | 0.7       |             
- **LUIGI'S MANSION**                 |🇪🇺| 3627     | 82%        | 1.5.0     |             
+ **LUIGI'S MANSION**                 |🇪🇺| 3627     | 82%        | 1.5.0     |   
+ **LUIGI'S MANSION**                 |US| 2246     | ~79%       | 1.5.10    |          
  **Mario Kart Double Dash!**         |🇪🇺| 2421     | 99%        | 0.9.0.0   |             
  **Mario Party 4**                   |🇪🇺| 5375     | 97%        | 0.9.17.18 |              
  **Mario Party 5**                   |🇪🇺| 7420     | 96%        | 0.9.17.18 |             
