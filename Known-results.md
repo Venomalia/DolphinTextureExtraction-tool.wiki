@@ -123,13 +123,14 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Mario Party 8**                   |🇪🇺| 2735  | 99%        | 0.8.12.0  |             
  **Mario Party 9**                   |🇪🇺| 9836  | 100%       | 1.5.1     |             
  **Mario Strikers Charged Football** |🇪🇺| 1903  | 39% - 45%  | 1.5.25    |            
- **Metroid Prime Trilogy**           |🇪🇺| 23056 | 99%        | 1.5.0     |             
- **Metroid: Other M**                |🇪🇺| 14193 | 98%        | 1.5.1     |             
- **Mobile Suit Gundam MS Sensen 0079**|🇯🇵| 2280  | 51%        | 0.9.14.13 |             
- **Monster Lab**                     |🇺🇸| 0     | 0%         | 0.7.3.1   |             
- **Muramasa: The Demon Blade**       |🇪🇺| 1894  | 100%       | 1.5.25    |             
- **Mushroom Men: The Spore Wars**    |🇺🇸| 2984  | 89% - 99%  | 0.8.9.0   |             
- **Need For Speed - Undercover**     |🇪🇺| 89    | 0%         | 0.9.0.0   | [¹](#notes) 
+ **Metroid Prime Trilogy**           |🇪🇺| 23056 | 99%        | 1.5.0     |
+ **Metroid: Other M**                |🇪🇺| 14193 | 98%        | 1.5.1     |
+ **Mobile Suit Gundam MS Sensen 0079**|🇯🇵| 2280  | 51%        | 0.9.14.13 |
+ **Monster Lab**                     |🇺🇸| 0     | 0%         | 0.7.3.1   |
+ **Muramasa: The Demon Blade**       |🇪🇺| 1894  | 100%       | 1.5.25    |
+ **Mushroom Men: The Spore Wars**    |🇺🇸| 2984  | 89% - 99%  | 0.8.9.0   |
+ **NARUTO Clash of Ninja Revolution**|🇺🇸| 2723  | 51%        | 1.5.25    |
+ **Need For Speed - Undercover**     |🇪🇺| 89    | 0%         | 0.9.0.0   | [¹](#notes)  
  **New SUPER MARIO BROS. Wii**       |🇪🇺| 2348  | 86% - 99%  | 1.0.0.0   |             
  **Night'S Journey Of Dreams**       |🇺🇸| 2554  | 43%        | 0.7       |             
  **Opoona**                          |🇺🇸| 281   | 0%         | 0.7.3.0   |             
