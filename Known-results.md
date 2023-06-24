@@ -122,7 +122,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Go Vacation**                     |🇺🇸| 14883 | 38% - 98%  | 1.5.25     |
  **Harvest Moon: Animal Parade**     |🇺🇸| 6336  | 95%        | 1.5.25 |             
  **Link'S Crossbow Training**        |🇺🇸| 3199  | 100%       | 1.5.25       |             
- **Little King'S Story**             |🇺🇸| 4230  | 96%        | 1.5.25   |
+ **Little King's Story**             |🇺🇸| 4230  | 96%        | 1.5.25   |
  **Lost in Shadow**                  |🇺🇸| 1730  | 100%       | 1.5.25   |
  **Mario & Sonic At The<br>London 2012 Olympic Games**     |🇪🇺| 5103  | 23% - 91%  | 0.7       |             
  **Mario Kart Wii**                  |🇪🇺| 3399  | 55%        | 0.9.0.0   | [¹](#notes) 
