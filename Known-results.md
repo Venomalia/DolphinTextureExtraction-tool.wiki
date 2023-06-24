@@ -112,7 +112,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Eledees**                         |🇪🇺| 2845      | 98%        | 0.7.3.0   |             
  **Fatal Frame IV**                  |🇯🇵| 3827      | 99%        | 0.8.16.0  |             
  **Fifa 15 - Legacy Edition**        |🇪🇺| 262   | 2%         | 0.9.0.0   |             
- **Final Fantasy Crystal Chronicles<br>- Crystal Bearers** |🇺🇸| 2228  | 18% - 23%  | 0.8.3.3   | [¹](#notes) 
+ **Final Fantasy Crystal Chronicles<br>- Crystal Bearers** |🇺🇸| 2432  | 18% - 23%  | 1.5.25   | [¹](#notes) 
  **Final Fantasy Fables<br>Chocobo'S Dungeon**             |🇺🇸| 5084  | 87%        | 0.7.8.0   |             
  **Fire Emblem: Radiant Dawn**       |🇪🇺| 15365 | 97%        | 0.8.16.0  |             
  **Fishing Resort**                  |🇺🇸| 6004  | 99%        | 1.5.25   |             
