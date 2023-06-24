@@ -105,7 +105,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Donkey Kong Jungle Beat**         |🇪🇺| 1507      | 100%       | 0.7       |             
  **Dragon Ball -<br>Revenge Of King Piccolo**|🇪🇺| 2959  | 99%        | 0.9.0.0   | [¹](#notes) 
  **Dragon Ball Z -<br>Budokai Tenkaichi 3**|🇪🇺| 150   | 0%         | 0.9.0.0   |             
- **Dragon Quest Swords:<br>The Masked Queen and the Tower of Mirrors**                     |🇺🇸| 3674     | 91%         | 1.5.25   |
+ **Dragon Quest Swords:<br>The Masked Queen and<br>the Tower of Mirrors**                     |🇺🇸| 3674     | 91%         | 1.5.25   |
  **Driver - San Francisco**          |🇪🇺| 2359      | 53%        | 0.9.0.0   | [¹](#notes) 
  **Earth Seeker**                    |🇯🇵| 1649      | 89 - 98%   | 1.5.25   | [¹](#notes) 
  **Elebits**                         |🇺🇸| 2875      | 98%        | 1.5.25   |
@@ -145,7 +145,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Pitfall: The Big Adventure**      |🇺🇸| 2440  | 7% - 31%   | >1.1.2.0  |             
  **Punch Out**                       |🇪🇺| ?     | 0%         | 0.7       |             
  **Red Steel**                       |🇪🇺| 953   | 5% - 26%   | 0.7.3.1   |             
- **Rhythym Heaven Fever**            |🇺🇸| 1349  | 100%       | 1.5.25   |             
+ **Rhythm Heaven Fever**             |🇺🇸| 1349  | 100%       | 1.5.25   |             
  **Rune Factory Frontier**           |🇪🇺| 4123  | 99%        | 1.5.1     |             
  **Rune Factory Frontier**           |🇺🇸| 3606  | 75%        | 1.5.25     |             
  **Rune Factory Tides Of Destiny**   |🇺🇸| 2039  | 99%        | 1.5.25   |             
