@@ -135,6 +135,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Mobile Suit Gundam MS Sensen 0079**|🇯🇵| 2456  | 99%        | 1.5.25 |
  **Monster Lab**                     |🇺🇸| 0     | 0%         | 1.5.25   |
  **Muramasa: The Demon Blade**       |🇪🇺| 1894  | 100%       | 1.5.25    |
+ **Muramasa: The Demon Blade**       |US| 1809  | ~ 100%     | 1.5.25    |
  **Mushroom Men: The Spore Wars**    |🇺🇸| 2984  | 95%        | 1.5.25   |
  **NARUTO Clash of Ninja Revolution**|🇺🇸| 2723  | 51%        | 1.5.25    |
  **Need For Speed - Undercover**     |🇪🇺| 89    | 0%         | 0.9.0.0   | [¹](#notes)  
