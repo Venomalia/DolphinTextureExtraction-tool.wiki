@@ -21,13 +21,18 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Doshin the Giant**                |🇪🇺| 1992     | 84% - 98%  | 0.7       |             
  **Dragon Ball Z - Sagas**           |🇪🇺| 0        | 0%         | 0.9.0.0   |             
  **F-ZERO GX**                       |🇪🇺| 8828     | 85% - 99%  | 1.5.25    |             
+ **FIFA 07**                         |🇩🇪| 2        | 0%         | 1.5.25    |
  **Final Fantasy Crystal Chronicles**|🇪🇺| 0        | 0%         | 0.9.0.0   |             
- **Harvest Moon A Wonderful Life**   |🇩🇪| 4057     | 81% - 99%  | 0.9.0.0   |             
+ **Harry Potter and the Goblet of Fire** |🇩🇪| 0        | 0%         | 1.5.25    |
+ **Harry Potter and the Prisoner of Azkaban** |🇩🇪| 0        | 0%         | 1.5.25    |
+ **Harry Potter and the Sorcerer's Stone** |🇪🇺| 0        | 0%         | 1.5.25    |
+ **Harry Potter and the Chamber of Secrets** |🇪🇺| 0        | 0%         | 1.5.25    |
+ **Harvest Moon A Wonderful Life**   |🇩🇪| 4128     | 81% - 99%  | 1.5.25    |             
  **Kidou Senshi Gundam<br>Gundam vs. Z Gundam**|🇯🇵| 43       | 48%        | 0.8.2.6   |             
  **Kirby Air Ride**                  |🇪🇺|0         | 0%         | 0.7       |             
- **LUIGI'S MANSION**                 |🇪🇺| 3627     | 82%        | 1.5.0     |   
+ **LUIGI'S MANSION**                 |🇪🇺| 3627     | 82%        | 1.5.25    |   
  **LUIGI'S MANSION**                 |🇺🇸| 2246     | ~79%       | 1.5.10    |          
- **Mario Kart Double Dash!**         |🇪🇺| 2421     | 99%        | 0.9.0.0   |     
+ **Mario Kart Double Dash!**         |🇪🇺| 2432     | 99%        | 1.5.25    |     
  **Mario Smash Football**            |🇪🇺| 1858     | 76% - 97%  | 1.5.25    |                          
  **Mario Party 4**                   |🇪🇺| 5375     | 97%        | 0.9.17.18 |              
  **Mario Party 5**                   |🇪🇺| 7496     | 96%        | 1.5.25    |             
@@ -36,17 +41,17 @@ The number of textures refers only to the base textures without mipmaps, the num
  **MarioGolf Toadstool Tour**        |🇪🇺|          | 0%         | 0.8.9.0   |             
  **Metroid Prime 1**                 |🇪🇺| 7511     | 99%        | 0.8.9.0   |             
  **Metroid Prime 2**                 |🇪🇺| 5619     | 100%%      | 1.5.0     |             
- **Need for Speed - Carbon**         |🇪🇺| 0        | 0%         | 0.9.0.0   |             
- **Need for Speed - Most Wanted**    |🇪🇺| 0        | 0%         | 0.9.0.0   |             
- **Need for Speed - Underground**    |🇪🇺| 0        | 0%         | 0.9.0.0   |             
- **Need for Speed - Underground 2**  |🇪🇺| 0        | 0%         | 0.9.0.0   |             
+ **Need for Speed - Carbon**         |🇩🇪| 0        | 0%         | 1.5.25    |             
+ **Need for Speed - Most Wanted**    |🇩🇪| 0        | 0%         | 1.5.25    |             
+ **Need for Speed - Underground**    |🇩🇪| 0        | 0%         | 1.5.25    |             
+ **Need for Speed - Underground 2**  |🇩🇪| 0        | 0%         | 1.5.25    |             
  **Odama**                           |🇪🇺| 778      | 70% - 92%  | 0.7       |             
  **One Piece: Grand Adventure**      |🇪🇺| 0        | 0%         | 0.7.6.2   |             
  **phantasy star online<br>episode I & II** |🇪🇺| 7169     | 37% - 97%  | 1.5.1   |             
  **Paper Mario: The<br>Thousand-Year Door** |🇪🇺| 9106     | 37% - 97%  | 1.5.1   |             
- **Pikmin 1**                        |🇪🇺| 938      | 61% - 90%  | 0.9.0.0   |   
+ **Pikmin 1**                        |🇪🇺| 938      | 61% - 90%  | 1.5.25    |   
  **Pikmin 1**                        |US| 867      |~ 55% - 86% | 1.5.25   |          
- **Pikmin 2**                        |🇪🇺| 3085     | 100%       | 0.9.0.0   | [¹](#notes) 
+ **Pikmin 2**                        |🇪🇺| 3085     | 100%       | 1.5.25    | [¹](#notes) 
  **Pitfall: The Lost Expedition**    |🇺🇸| 2264     | 8% - 56%   | 1.1.2.0   |             
  **Pokemon Colosseum**               |🇪🇺| 2530     | 99%        | 1.5.0     |
  **Pokemon Colosseum**               |🇺🇸| 2426     | 98%        | 1.5.10    |             
@@ -60,30 +65,33 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Sonic Adventure 2 Battle**        |🇪🇺| 7195     | 61% - 98%  | 1.0.0.0   |             
  **SoulCalibur 2**                   |🇪🇺|          | 0%         | 0.7       |             
  **Soul Calibur 2**                   |🇯🇵|          | 0%         | 1.5.25       |             
- **SpongeBob SquarePants -<br>Lights, Camera, Pants!** |🇪🇺| 0        | 0%         | 0.9.0.0   |             
+ **SpongeBob SquarePants -<br>Lights, Camera, Pants!** |🇩🇪| 0        | 0%         | 1.5.25   |             
  **Spyro: A Hero's Tail**            |🇪🇺| 2        | 0%         | 0.7.6.2   |             
+ **SSX 3**                           |🇪🇺| 0        | 0%         | 1.5.25    | 
  **Star Fox Adventures**             |🇪🇺| 0        | 0%         | 1.5.0     |             
  **Star Fox Assault**                |🇪🇺| 3270     | 97%        | 1.5.25   | [¹](#notes) 
  **Super Mario Sunshine**            |🇪🇺| 1851     | 97%        | 1.5.25    |             
  **Super Smash Bros Melee**          |🇪🇺| 0        | 0%         | 0.7       |           
  **Super Monkey Ball**               |🇪🇺| 3080     | 34% - 91%  | 1.5.25    |      
- **Tak: The Great Juju Challenge**   |🇪🇺| 0        | 0%         | 0.9.0.0   |             
+ **Tak: The Great Juju Challenge**   |🇪🇺| 0        | 0%         | 1.5.25    |             
  **Tales of Symphonia**              |🇪🇺| 3447     | ~95% | 1.4.13.513 | [¹](#notes) 
+ **Tales of Symphonia**              |🇩🇪| 3447     | ~95%       | 1.5.25    | [¹](#notes) 
  **Tales of Symphonia(CD2)**         |🇪🇺| 3313     | 90% - 100% | 0.9.0.0   | [¹](#notes) 
- **Teenage Mutant Ninja Turtles**    |🇪🇺| 0        | 0%         | 0.9.0.0   |             
+ **Tales of Symphonia(CD2)**         |🇩🇪| 3446     | ~95%       | 1.5.25    | [¹](#notes) 
+ **Teenage Mutant Ninja Turtles**    |🇪🇺| 3        | 0%         | 1.5.25    |             
  **The Legend of Zelda Four Swords** |🇪🇺| 1740     | 99%        | 1.5.0     |             
  **The Legend of Zelda Four Swords** |🇺🇸| 1350     | 99%        | 1.5.0     |             
  **The Legend of Zelda Four Swords** |🇯🇵| 2430     | 96%        | 1.5.0     |             
  **The Legend of Zelda<br>The Wind Waker**|🇪🇺| 4372     | 99%        | 1.5.25  |             
- **The Legend of Zelda<br>Twilight Princess**|🇪🇺| 6364     | 99%        | 1.0.0.0   | Some textures are corrupted            
+ **The Legend of Zelda<br>Twilight Princess**|🇪🇺| 6443     | 100%        | 1.5.25   | Some textures are corrupted            
  **The Simpsons - Hit & Run**        |🇪🇺| 1        | 0%         | 0.9.0.0   |        
  **Tengai Makyō II: Manji Maru**     |🇯🇵| 60150    | 88% - 100% | 1.5.25    |
- **Tom Clancy's Rainbow Six<br>- Lockdown** |🇪🇺| 9        | 0%         | 0.9.0.0   |   
- **Tom Clancy's Splinter Cell**      |🇪🇺| 9        | 0%         | 0.9.0.0   |             
- **Tom Clancy's Splinter Cell<br>- Chaos Theory (CD1+2)** |🇪🇺| 9+9      | 0%         | 0.9.0.0   |             
- **Tomb Raider - Legend**            |🇪🇺| 0        | 0%         | 0.9.0.0   |             
- **Tony Hawk's Pro Skater 4**        |🇪🇺| 0        | 0%         | 0.9.0.0   |             
- **Tony Hawk's Underground**         |🇪🇺| 0        | 0%         | 0.9.0.0   |             
+ **Tom Clancy's Rainbow Six<br>- Lockdown** |🇪🇺| 9        | 0%         | 1.5.25   |   
+ **Tom Clancy's Splinter Cell**      |🇪🇺| 9        | 0%         | 1.5.25   |             
+ **Tom Clancy's Splinter Cell<br>- Chaos Theory (CD1+2)** |🇪🇺| 9+9      | 0%         | 1.5.25   |             
+ **Tomb Raider - Legend**            |🇪🇺| 0        | 0%         | 1.5.25    |             
+ **Tony Hawk's Pro Skater 4**        |🇩🇪| 0        | 0%         | 1.5.25    |             
+ **Tony Hawk's Underground**         |🇪🇺| 0        | 0%         | 1.5.25    |             
  **Viewtiful Joe**                   |🇪🇺| 118      | 0%         | 0.8.2.6   |             
  **Viewtiful Joe 2**                 |🇪🇺| 0        | 0%         | 0.7.6.2   |             
  **Wario World**                     |🇪🇺| 262      | 35%        | 1.5.25    |        
@@ -94,7 +102,7 @@ The number of textures refers only to the base textures without mipmaps, the num
 :------------------------------------|--|:--------:|:----------:|:---------:|:------------
  **Animal Crossing Wii**             |🇪🇺| 2172      | 62%        | 0.7       |             
  **Arc Rise Fantasia**               |🇪🇺| 7840      | 100%       | 0.7.9.1   | [¹](#notes) 
- **Arc Rise Fantasia**               |🇺🇸| 6444      | 99%        | 1.5.25    |
+ **Arc Rise Fantasia**               |🇺🇸| 6635      | 84%        | 1.5.25    |
  **Bleach: Shattered Blade**         |🇺🇸| 1595      | 35% - 84%  | 1.5.1.527 |                      
  **Boom Blox**                       |🇺🇸| 10        | 0%         | 1.5.25    |             
  **Boom Street**                     |🇪🇺| 4856      | 100%       | 0.7       |             
