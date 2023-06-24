@@ -160,7 +160,8 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Super Swing Golf Season 2**       |🇺🇸| 0     | 0%         | 0.9.0.0   |             
  **Takt Of Magic**                   |🇯🇵| 3653  | 99%        | 1.5.25   |
  **Tales Of Symphonia:<br>Dawn Of The New World**|🇺🇸| 3972  | 19% - 22%  | 0.7.6.2   | [¹](#notes) 
- **The Kore Gang**                   |🇺🇸| 3322  | 35% - 92%  | 1.5.25   |           
+ **The Kore Gang**                   |🇺🇸| 3322  | 35% - 92%  | 1.5.25   |  
+**THE LAST STORY**                   |🇺🇸| 7732  |~ 76% - 99% | 1.5.25   |         
  **The Legend Of Spyro -<br>Dawn Of The Dragon**|🇺🇸| 185   | 0%         | 0.9.0.0   |             
  **The Legend Of Zelda Skyward Sword**|🇪🇺| 6382  | 43%        | 0.9.0.0   | [¹](#notes) 
  **The Legend Of<br>Zelda Twilight Princess**|🇪🇺| 6396  | 99%        | 0.7       | Some textures are corrupted  
