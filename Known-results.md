@@ -143,7 +143,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Ghostbusters: The Video Game**    |🇺🇸| 2138  | 95%        | 1.5.25   |             
  **Go Vacation**                     |🇺🇸| 14883 | 38% - 98%  | 1.5.25     |
  **Harvest Moon: Animal Parade**     |🇺🇸| 6336  | 95%        | 1.5.25 |             
- **Link'S Crossbow Training**        |🇺🇸| 3199  | 100%       | 1.5.25       |             
+ **Link's Crossbow Training**        |🇺🇸| 3199  | 100%       | 1.5.25       |             
  **Little King's Story**             |🇺🇸| 4230  | 96%        | 1.5.25   |
  **Lost in Shadow**                  |🇺🇸| 1730  | 100%       | 1.5.25   |
  **Mario & Sonic At The<br>London 2012 Olympic Games**     |🇪🇺| 5103  | 23% - 91%  | 0.7       |             
@@ -156,16 +156,16 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Mobile Suit Gundam MS Sensen 0079**|🇯🇵| 2456  | 99%        | 1.5.25 |
  **Monster Lab**                     |🇺🇸| 0     | 0%         | 1.5.25   |
  **Muramasa: The Demon Blade**       |🇪🇺| 1894  | 100%       | 1.5.25    |
- **Muramasa: The Demon Blade**       |US| 1809  | ~ 100%     | 1.5.25    |
+ **Muramasa: The Demon Blade**       |🇺🇸| 1809  | ~ 100%     | 1.5.25    |
  **Mushroom Men: The Spore Wars**    |🇺🇸| 2984  | 95%        | 1.5.25   |
  **MX vs. ATV: Untamed**             |🇺🇸| 149   | 0%         | 1.5.25    |
  **NARUTO Clash of Ninja Revolution**|🇺🇸| 2723  | 51%        | 1.5.25    |
  **Need For Speed - Undercover**     |🇪🇺| 0     | 0%         | 1.5.25    | [¹](#notes)  
  **New SUPER MARIO BROS. Wii**       |🇪🇺| 2348  | 86% - 99%  | 1.0.0.0   |             
- **Night'S Journey Of Dreams**       |🇺🇸| 2582  | 43%        | 1.5.25       |             
+ **Night's Journey Of Dreams**       |🇺🇸| 2582  | 43%        | 1.5.25       |             
  **No More Heroes**                  |🇺🇸| 1240  | 20% -66%   | 1.5.25     
  **Opoona**                          |🇺🇸| 280   | 0%         | 1.5.25   |             
- **Pandora S Tower**                 |🇪🇺| 3578  | 49%        | 1.5.25    |             
+ **Pandora's Tower**                 |🇪🇺| 3578  | 49%        | 1.5.25    |             
  **Pitfall: The Big Adventure**      |🇺🇸| 2440  | 7% - 31%   | >1.1.2.0  |             
  **Punch Out**                       |🇪🇺| ?     | 0%         | 0.7       |             
  **Rayman Origins**                  |🇪🇺| 198   | 1%         | 1.5.25    |
