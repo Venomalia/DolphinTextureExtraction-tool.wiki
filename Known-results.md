@@ -190,7 +190,8 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Super Swing Golf Season 2**       |🇺🇸| 0     | 0%         | 1.5.25   |             
  **Takt Of Magic**                   |🇯🇵| 3653  | 99%        | 1.5.25   |
  **Tales Of Symphonia:<br>Dawn Of The New World**|🇺🇸| 4158  | 57% - 97%  | 1.5.25   |
-**The Conduit**                   |🇺🇸| 187 |~ 0%  | 1.5.25   |
+ **Tatsunoko vs. Capcom: Ultimate All-Stars**|🇺🇸| 2867  | ~ 65%  | 1.5.25   |
+ **The Conduit**                   |🇺🇸| 187 |~ 0%  | 1.5.25   |
  **The Kore Gang**                   |🇺🇸| 3322  | 35% - 92%  | 1.5.25   |  
  **THE LAST STORY**                  |🇺🇸| 7732  |~ 76% - 99% | 1.5.25   |         
  **The Legend Of Spyro -<br>Dawn Of The Dragon**|🇪🇺| 185   | 0%         | 1.5.25    |             
@@ -201,7 +202,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **The Sky Crawlers: Innocent Aces** |🇺🇸| 2413  | 69% - 97%  | 1.5.25   |             
  **Tony Hawk'S Proving Ground**      |🇪🇺| 154   | 0%         | 1.5.25   |             
  **Trauma Center - New Blood**       |🇺🇸| 831   | 70% - 92%  | 1.5.25   |  
-**VALHALLA KNIGHTS ELDAR SAGA**     |🇺🇸| 3666  | ~ 76% - 99%  | 1.5.25 |           
+ **VALHALLA KNIGHTS ELDAR SAGA**     |🇺🇸| 3666  | ~ 76% - 99%  | 1.5.25 |           
  **WarioWare Smooth Moves**          |🇪🇺| 8482  | 96%        | 0.7       |             
  **WarioWare Smooth Moves**          |🇺🇸| 8516  | 96%        | 1.5.25       |        
  **Wii Party**                       |🇪🇺| 7431  | 78% - 99%  | 0.7       |             
