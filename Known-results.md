@@ -210,7 +210,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Wii Sports Resort**               |🇪🇺| 2600  | 99%        | 1.5.25    |             
  **Wii Sports**                      |🇪🇺| 1212  | 100%       | 0.7       |             
  **Xenoblade Chronicles**            |🇪🇺| 14781 | 98%        | 0.8.3.3   | [¹](#notes) 
-**Xenoblade Chronicles**            |US| 12888 | ~ 87% - 100% | 1.5.25   | [¹](#notes)
+ **Xenoblade Chronicles**            |🇺🇸| 12888 | ~ 87% - 100% | 1.5.25   | [¹](#notes)
  **Zack And Wiki:<br>Quest For Barbaros' Treasure**|🇪🇺| 4533  | 34% - 58%  | 0.7.1     |             
  **Zack And Wiki:<br>Quest For Barbaros' Treasure**|🇺🇸| 4688  | 34% - 58%  | 1.5.25     |             
 
