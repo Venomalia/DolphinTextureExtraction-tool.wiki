@@ -68,7 +68,8 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Pokemon XD**                      |🇪🇺| 7480     | 99%        | 1.5.0     |
  **Pokemon XD**                      |🇺🇸| 7359    | 99%        | 1.5.10     |             
  **Prince of Persia The Sands of Time** |🇺🇸| 9    | 0%         | 1.5.25     | 
-**Prince of Persia:<br>Warrior Within** |🇪🇺| 0        | 0%         | 0.7       |            
+**Prince of Persia:<br>Warrior Within** |🇪🇺| 0        | 0%         | 0.7       |  
+**RESIDENT EVIL CODE: Veronica X** |us| 7        | ~ 17%        | 1.5.25    |           
  **Serious Sam - Next Encounter**    |🇪🇺| 0        | 0%         | 1.5.25    |
  **Shinseiki GPX Cyber Formula**     |🇯🇵| 9        | 0%         | 0.8.2.6   |             
  **Skies of Arcadia**                |🇪🇺| 8        | 4%         | 1.5.25    | 
