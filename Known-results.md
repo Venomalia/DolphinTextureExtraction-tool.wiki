@@ -114,9 +114,8 @@ The number of textures refers only to the base textures without mipmaps, the num
 
  **Name**                            |🌐| Textures | Rate       | Version   | Info        
 :------------------------------------|--|:--------:|:----------:|:---------:|:------------
- 
-**Animal Crossing Wii**             |🇪🇺| 2172      | 62%        | 0.7       | 
-**Animal Crossing Wii**             |us| 4275      | ~ 72%      | 1.5.25    |             
+ **Animal Crossing Wii**             |🇪🇺| 2172      | 62%        | 0.7       | 
+ **Animal Crossing Wii**             |us| 4275      | ~ 72%      | 1.5.25    |             
  **Arc Rise Fantasia**               |🇪🇺| 7840      | 100%       | 0.7.9.1   | [¹](#notes) 
  **Arc Rise Fantasia**               |🇺🇸| 6635      | 84%        | 1.5.25    |
  **Avatar - The Legend of Aang**     |🇪🇺| 149       | 99%        | 1.5.25    |
