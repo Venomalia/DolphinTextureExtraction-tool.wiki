@@ -60,7 +60,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **phantasy star online<br>episode I & II** |🇪🇺| 7169     | 37% - 97%  | 1.5.1   |             
  **Paper Mario: The<br>Thousand-Year Door** |🇪🇺| 9106     | 37% - 97%  | 1.5.1   |             
  **Pikmin 1**                        |🇪🇺| 938      | 61% - 90%  | 1.5.25    |   
- **Pikmin 1**                        |US| 867      |~ 55% - 86% | 1.5.25   |          
+ **Pikmin 1**                        |🇺🇸| 867      |~ 55% - 86% | 1.5.25   |          
  **Pikmin 2**                        |🇪🇺| 3085     | 100%       | 1.5.25    | [¹](#notes) 
  **Pitfall: The Lost Expedition**    |🇺🇸| 2264     | 8% - 56%   | 1.1.2.0   |             
  **Pokemon Colosseum**               |🇪🇺| 2530     | 99%        | 1.5.0     |
