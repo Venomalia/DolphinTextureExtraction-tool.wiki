@@ -67,9 +67,9 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Pokemon Colosseum**               |🇺🇸| 2426     | 98%        | 1.5.10    |             
  **Pokemon XD**                      |🇪🇺| 7480     | 99%        | 1.5.0     |
  **Pokemon XD**                      |🇺🇸| 7359    | 99%        | 1.5.10     |             
- **Prince of Persia The Sands of Time** |🇺🇸| 9    | 0%         | 1.5.25     | 
-**Prince of Persia:<br>Warrior Within** |🇪🇺| 0        | 0%         | 0.7       |  
-**RESIDENT EVIL CODE: Veronica X** |us| 7        | ~ 17%        | 1.5.25    |           
+ **Prince of Persia The Sands of Time** |🇺🇸| 9    | 0%         | 1.5.25     |
+ **Prince of Persia:<br>Warrior Within** |🇪🇺| 0        | 0%         | 0.7       |  
+ **RESIDENT EVIL CODE: Veronica X** |us| 7        | ~ 17%        | 1.5.25    |           
  **Serious Sam - Next Encounter**    |🇪🇺| 0        | 0%         | 1.5.25    |
  **Shinseiki GPX Cyber Formula**     |🇯🇵| 9        | 0%         | 0.8.2.6   |             
  **Skies of Arcadia**                |🇪🇺| 8        | 4%         | 1.5.25    | 
@@ -176,8 +176,8 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Rhythm Heaven Fever**             |🇺🇸| 1349  | 100%       | 1.5.25   |             
  **Rune Factory Frontier**           |🇪🇺| 4123  | 99%        | 1.5.25    |             
  **Rune Factory Frontier**           |🇺🇸| 3606  | 75%        | 1.5.25     |             
- **Rune Factory Tides Of Destiny**   |🇺🇸| 2039  | 99%        | 1.5.25   |             
- **Sengoku Basara 3: Utage**         |🇯🇵| 1     | 0%         | 1.5.25   |             
+ **Rune Factory Tides Of Destiny**   |🇺🇸| 2779  | 93%        | 1.6.9    |             
+ **Sengoku Basara 3: Utage**         |🇯🇵| 4975  | 30%        | 1.6.9    |             
  **Sin & Punishment: Star Successor**|🇺🇸| 1597  | 98%        | 1.5.25    |             
  **Sonic And The Black Knight**      |🇪🇺| 3141  | 99%        | 1.5.0     |             
  **Sonic Colours**                   |🇪🇺| 3684  | 99%        | 1.5.1     |             
@@ -189,11 +189,11 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Super Mario Galaxy 2**            |🇪🇺| 3208  | 99%        | 1.5.0     |             
  **Super Paper Mario**               |🇪🇺| 9380  | 89% - 100% | 1.5.1     |             
  **Super Smash Bros. Brawl**         |🇪🇺| 15973 | 99%        | 1.5.25   |             
- **Super Swing Golf Season 2**       |🇺🇸| 0     | 0%         | 1.5.25   |             
+ **Super Swing Golf Season 2**       |🇺🇸| 5751  | 25 - 90%   | 1.6.9    |             
  **Takt Of Magic**                   |🇯🇵| 3653  | 99%        | 1.5.25   |
  **Tales Of Symphonia:<br>Dawn Of The New World**|🇺🇸| 4158  | 57% - 97%  | 1.5.25   |
  **Tatsunoko vs. Capcom:<br>Ultimate All-Stars**|🇺🇸| 2867  | ~ 65%  | 1.5.25   |
- **The Conduit**                   |🇺🇸| 187 |~ 0%  | 1.5.25   |
+ **The Conduit**                     |🇺🇸| 187 |~ 0%  | 1.5.25   |
  **The Kore Gang**                   |🇺🇸| 3322  | 35% - 92%  | 1.5.25   |  
  **THE LAST STORY**                  |🇺🇸| 7732  |~ 76% - 99% | 1.5.25   |         
  **The Legend Of Spyro -<br>Dawn Of The Dragon**|🇪🇺| 185   | 0%         | 1.5.25    |             
@@ -204,7 +204,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **The Sky Crawlers: Innocent Aces** |🇺🇸| 2413  | 69% - 97%  | 1.5.25   |             
  **Tony Hawk'S Proving Ground**      |🇪🇺| 154   | 0%         | 1.5.25   |             
  **Trauma Center - New Blood**       |🇺🇸| 831   | 70% - 92%  | 1.5.25   |  
- **VALHALLA KNIGHTS ELDAR SAGA**     |🇺🇸| 3666  | ~ 76% - 99%  | 1.5.25 |           
+ **Valhalla Knights: Eldar Saga**    |🇺🇸| 3666  | ~ 76% - 99%  | 1.5.25 |           
  **WarioWare Smooth Moves**          |🇪🇺| 8482  | 96%        | 0.7       |             
  **WarioWare Smooth Moves**          |🇺🇸| 8516  | 96%        | 1.5.25       |        
  **Wii Party**                       |🇪🇺| 7431  | 78% - 99%  | 0.7       |             
