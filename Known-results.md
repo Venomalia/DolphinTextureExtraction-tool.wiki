@@ -58,7 +58,8 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Odama**                           |🇪🇺| 778      | 70% - 92%  | 0.7       |             
  **One Piece: Grand Adventure**      |🇪🇺| 0        | 0%         | 0.7.6.2   |             
  **phantasy star online<br>episode I & II** |🇪🇺| 7169     | 37% - 97%  | 1.5.1   |             
- **Paper Mario: The<br>Thousand-Year Door** |🇪🇺| 9106     | 37% - 97%  | 1.5.1   |             
+ **Paper Mario: The<br>Thousand-Year Door** |🇪🇺| 9106     | 37% - 97%  | 1.5.1   |
+**Paper Mario: The<br>Thousand-Year Door** |us| 8815     | ~ 36% - 97%  | 1.7.2  |             
  **Pikmin 1**                        |🇪🇺| 938      | 61% - 90%  | 1.5.25    |   
  **Pikmin 1**                        |🇺🇸| 867      |~ 55% - 86% | 1.5.25   |          
  **Pikmin 2**                        |🇪🇺| 3085     | 100%       | 1.5.25    | [¹](#notes) 
