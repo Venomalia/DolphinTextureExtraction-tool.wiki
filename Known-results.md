@@ -182,7 +182,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Sonic And The Black Knight**      |🇪🇺| 3141  | 99%        | 1.5.0     |             
  **Sonic Colours**                   |🇪🇺| 3684  | 99%        | 1.5.1     |             
  **Sonic Unleashed**                 |🇪🇺| 9680  | 97%        | 1.5.0     |             
- **Sonic And The Secret Rings**      |🇪🇺| 244   | 7%         | 0.9.8.9   |             
+ **Sonic And The Secret Rings**      |us| 2198   | ~57%-85%         | 1.7.2   |             
  **Spectrobes: Origins**             |🇺🇸| 13123 | 88% - 100% | 1.5.25   |             
  **Star Wars: The Force Unleashed**  |🇺🇸| 4618  | 98%        | 1.5.25   |             
  **Super Mario Galaxy 1**            |🇪🇺| 3541  | 100%       | 1.5.0     |             
