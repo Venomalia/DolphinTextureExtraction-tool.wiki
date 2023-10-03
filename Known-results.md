@@ -31,11 +31,12 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Dragon Ball Z - Sagas**           |🇺🇸| 0        | 0%         | 1.5.25    |             
  **F-ZERO GX**                       |🇪🇺| 8828     | 85% - 99%  | 1.5.25    |             
  **FIFA 07**                         |🇩🇪| 2        | 0%         | 1.5.25    |
- **Final Fantasy Crystal Chronicles**|🇪🇺| 0        | 0%         | 1.5.25    |             
- **Harry Potter and the Goblet of Fire** |🇩🇪| 0        | 0%         | 1.5.25    |
- **Harry Potter and the Prisoner of Azkaban** |🇩🇪| 0        | 0%         | 1.5.25    |
- **Harry Potter and the Sorcerer's Stone** |🇪🇺| 0        | 0%         | 1.5.25    |
- **Harry Potter and the Chamber of Secrets** |🇪🇺| 0        | 0%         | 1.5.25    |
+ **Final Fantasy Crystal Chronicles**|🇪🇺| 7351     | 98%        | 1.7.2     |             
+ **Final Fantasy Crystal Chronicles**|🇺🇸| 7131     | 98%        | 1.7.2     |             
+ **Harry Potter and the<br>Goblet of Fire** |🇩🇪| 0        | 0%         | 1.5.25    |
+ **Harry Potter and the<br>Prisoner of Azkaban** |🇩🇪| 0        | 0%         | 1.5.25    |
+ **Harry Potter and the<br>Sorcerer's Stone** |🇪🇺| 0        | 0%         | 1.5.25    |
+ **Harry Potter and the<br>Chamber of Secrets** |🇪🇺| 0        | 0%         | 1.5.25    |
  **Harvest Moon: A Wonderful Life**  |🇩🇪| 4128     | 81% - 99%  | 1.5.25    |             
  **Harvest Moon: Another Wonderful Life**   |🇺🇸| 4217     | 81% - 99%  | 1.5.25    |
  **Kidou Senshi Gundam<br>Gundam vs. Z Gundam**|🇯🇵| 43       | 48%        | 0.8.2.6   |             
@@ -70,7 +71,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Pokemon XD**                      |🇺🇸| 7359    | 99%        | 1.5.10     |             
  **Prince of Persia The Sands of Time** |🇺🇸| 9    | 0%         | 1.5.25     |
  **Prince of Persia:<br>Warrior Within** |🇪🇺| 0        | 0%         | 0.7       |  
- **RESIDENT EVIL CODE: Veronica X** |us| 7        | ~ 17%        | 1.5.25    |           
+ **RESIDENT EVIL CODE: Veronica X** |🇺🇸| 7        | ~ 17%        | 1.5.25    |           
  **Serious Sam - Next Encounter**    |🇪🇺| 0        | 0%         | 1.5.25    |
  **Shinseiki GPX Cyber Formula**     |🇯🇵| 9        | 0%         | 0.8.2.6   |             
  **Skies of Arcadia**                |🇪🇺| 8        | 4%         | 1.5.25    | 
@@ -183,7 +184,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Sonic And The Black Knight**      |🇪🇺| 3141  | 99%        | 1.5.0     |             
  **Sonic Colours**                   |🇪🇺| 3684  | 99%        | 1.5.1     |             
  **Sonic Unleashed**                 |🇪🇺| 9680  | 97%        | 1.5.0     |             
- **Sonic And The Secret Rings**      |us| 2198   | ~57%-85%         | 1.7.2   |             
+ **Sonic And The Secret Rings**      |🇺🇸| 2198   | ~57%-85%         | 1.7.2   |             
  **Spectrobes: Origins**             |🇺🇸| 13123 | 88% - 100% | 1.5.25   |             
  **Star Wars: The Force Unleashed**  |🇺🇸| 4618  | 98%        | 1.5.25   |             
  **Super Mario Galaxy 1**            |🇪🇺| 3541  | 100%       | 1.5.0     |             
