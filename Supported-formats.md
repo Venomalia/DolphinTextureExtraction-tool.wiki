@@ -1,3 +1,6 @@
+These are all the formats that the tool currently supports,
+with the `Formats` command you get a similar list with all the formats it supports and knows.
+
  **Name**                            | Identifier | Info        
 :------------------------------------|:----------:|:----------
 Nintendo RARC Archive | RARC |
