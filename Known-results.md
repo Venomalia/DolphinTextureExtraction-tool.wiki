@@ -31,8 +31,8 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Dragon Ball Z - Sagas**           |🇺🇸| 0        | 0%         | 1.5.25    |             
  **F-ZERO GX**                       |🇪🇺| 8828     | 85% - 99%  | 1.5.25    |             
  **FIFA 07**                         |🇩🇪| 2        | 0%         | 1.5.25    |
- **Final Fantasy Crystal Chronicles**|🇪🇺| 7351     | 98%        | 1.7.2     |             
- **Final Fantasy Crystal Chronicles**|🇺🇸| 7131     | 98%        | 1.7.2     |             
+ **Final Fantasy Crystal Chronicles**|🇪🇺| 7351     | 98%        | 1.7.2     | [²](#notes)            
+ **Final Fantasy Crystal Chronicles**|🇺🇸| 7131     | 98%        | 1.7.2     | [²](#notes)         
  **Harry Potter and the<br>Goblet of Fire** |🇩🇪| 0        | 0%         | 1.5.25    |
  **Harry Potter and the<br>Prisoner of Azkaban** |🇩🇪| 0        | 0%         | 1.5.25    |
  **Harry Potter and the<br>Sorcerer's Stone** |🇪🇺| 0        | 0%         | 1.5.25    |
@@ -64,7 +64,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Pikmin 1**                        |🇪🇺| 938      | 61% - 90%  | 1.5.25    |   
  **Pikmin 1**                        |🇺🇸| 867      |~ 55% - 86% | 1.5.25   |          
  **Pikmin 2**                        |🇪🇺| 3085     | 100%       | 1.5.25    | [¹](#notes) 
- **Pitfall: The Lost Expedition**    |🇺🇸| 2264     | 8% - 56%   | 1.1.2.0   |             
+ **Pitfall: The Lost Expedition**    |🇺🇸| 2264     | 8% - 56%   | 1.1.2.0   | [²](#notes)        
  **Pokemon Colosseum**               |🇪🇺| 2530     | 99%        | 1.5.0     |
  **Pokemon Colosseum**               |🇺🇸| 2426     | 98%        | 1.5.10    |             
  **Pokemon XD**                      |🇪🇺| 7480     | 99%        | 1.5.0     |
@@ -171,7 +171,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **No More Heroes**                  |🇺🇸| 1240  | 20% -66%   | 1.5.25     
  **Opoona**                          |🇺🇸| 280   | 0%         | 1.5.25   |             
  **Pandora's Tower**                 |🇪🇺| 3578  | 49%        | 1.5.25    |             
- **Pitfall: The Big Adventure**      |🇺🇸| 2440  | 7% - 31%   | >1.1.2.0  |             
+ **Pitfall: The Big Adventure**      |🇺🇸| 2440  | 7% - 31%   | >1.1.2.0  | [²](#notes)   
  **Punch Out**                       |🇪🇺| ?     | 0%         | 0.7       |             
  **Rayman Origins**                  |🇪🇺| 198   | 1%         | 1.5.25    |
  **Red Steel**                       |🇪🇺| 953   | 5% - 26%   | 0.7.3.1   |             
@@ -191,7 +191,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Super Mario Galaxy 2**            |🇪🇺| 3208  | 99%        | 1.5.0     |             
  **Super Paper Mario**               |🇪🇺| 9380  | 89% - 100% | 1.5.1     |             
  **Super Smash Bros. Brawl**         |🇪🇺| 15973 | 99%        | 1.5.25   |             
- **Super Swing Golf Season 2**       |🇺🇸| 5751  | 25 - 90%   | 1.6.9    |             
+ **Super Swing Golf Season 2**       |🇺🇸| 5751  | 25 - 90%   | 1.6.9    | [²](#notes)   
  **Takt Of Magic**                   |🇯🇵| 3653  | 99%        | 1.5.25   |
  **Tales Of Symphonia:<br>Dawn Of The New World**|🇺🇸| 4158  | 57% - 97%  | 1.5.25   |
  **Tatsunoko vs. Capcom:<br>Ultimate All-Stars**|🇺🇸| 2867  | ~ 65%  | 1.5.25   |
@@ -227,3 +227,4 @@ The number of textures refers only to the base textures without mipmaps, the num
 
 ## Notes
 1. Set **Force** extract textures from unknown formats to `true`.
+2. Uses split IA8 palette texture pairs which can be combined to an RGBA texture.
