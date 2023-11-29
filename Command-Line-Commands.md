@@ -10,6 +10,7 @@ Split|s|Splits files in parts by file identifier (Magic number)|`Split` `Input` 
 Formats|f|Displays a list of known formats|`formats`
 Finalize|z|Separates RGBA textures & optimizes textures for dolphin|`finalize` `Input` `Output`[*](#notes) `Options`[*](#notes)
 CombineRGBA|rgba|Search for RGBA texture pairs and combine them|`combinergba` `Input` `Output`[*](#notes) `Options`[*](#notes)
+CombineBGRA|bgra|Search for BGRA texture pairs and combine them|`combinebgra` `Input` `Output`[*](#notes) `Options`[*](#notes)
 ### Parameter
 **Input**: Full path to the input directory.  
 **Output**: Full path to the output directory, if not specified, a new folder will be created.  
