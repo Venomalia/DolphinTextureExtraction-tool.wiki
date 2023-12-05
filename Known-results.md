@@ -180,7 +180,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Rune Factory Frontier**           |🇺🇸| 3606  | 75%        | 1.5.25     |             
  **Rune Factory Tides Of Destiny**   |🇺🇸| 2779  | 93%        | 1.6.9    |             
  **Sengoku Basara 3: Utage**         |🇯🇵| 4975  | 30%        | 1.6.9    |             
- **Sin & Punishment: Star Successor**|🇺🇸| 1597  | 98%        | 1.5.25    |             
+ **Sin & Punishment: Star Successor**|🇺🇸| 1751  | 98%        | 1.7.16    |             
  **Sonic And The Black Knight**      |🇪🇺| 3141  | 99%        | 1.5.0     |             
  **Sonic Colours**                   |🇪🇺| 3684  | 99%        | 1.5.1     |             
  **Sonic Unleashed**                 |🇪🇺| 9680  | 97%        | 1.5.0     |             
