@@ -10,12 +10,11 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Name**                            |🌐| Textures | Rate       | Version   | Info        
 :------------------------------------|--|:--------:|:----------:|:---------:|:------------
  **007 Nightfire**                   |🇩🇪| 11       | 0%         | 0.8.2.6   |             
- **Alien Hominid**                   |🇪🇺| 1        | 0%         | 0.7.6.2   |             
- **Asterix & Obelix XXL**            |🇪🇺| 1        | 0%         | 1.5.25    |
+ **Alien Hominid**                   |🇪🇺| 1        | 0%         | 1.8.0     |             
+ **Asterix & Obelix XXL**            |🇪🇺| 1        | 0%         | 1.8.0     |
  **ATV - Quad Power Racing 2**       |🇪🇺| 0        | 0%         | 1.5.25    |
  **Avatar - The Legend of Aang**     |🇪🇺| 0        | 0%         | 1.5.25    |
- **Baldur's Gate Dark Alliance**     |🇺🇸| 4        | 0%         | 1.5.1.527 |  
- **Batman Vengeance**                |🇪🇺| 5        | 0%         | 0.8.2.6   |             
+ **Baldur's Gate Dark Alliance**     |🇺🇸| 4        | 0%         | 1.5.1     |            
  **Beyond Good and Evil**            |🇪🇺| 0        | 0%         | 0.7       |             
  **Billy Hatcher and the Giant Egg** |🇪🇺| 153      | 1%         | 1.5.25    | [¹](#notes)           
  **Bloody Roar - Primal Fury**       |🇪🇺| 17       | 0%         | 1.5.25    |
@@ -48,8 +47,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Mario Party 4**                   |🇪🇺| 5375     | 97%        | 0.9.17.18 |              
  **Mario Party 5**                   |🇪🇺| 7496     | 96%        | 1.5.25    |             
  **Mario Party 6**                   |🇪🇺| 9220     | 89% - 100% | 0.9.17.18 |             
- **Mario Party 7**                   |🇪🇺| 8009     | 90% - 100% | 1.5.25    |             
- **MarioGolf Toadstool Tour**        |🇪🇺|          | 0%         | 0.8.9.0   |             
+ **Mario Party 7**                   |🇪🇺| 8009     | 90% - 100% | 1.5.25    |            
  **Metroid Prime 1**                 |🇪🇺| 7511     | 99%        | 0.8.9.0   |             
  **Metroid Prime 2**                 |🇪🇺| 5619     | 100%%      | 1.5.0     |             
  **Need for Speed - Carbon**         |🇩🇪| 0        | 0%         | 1.5.25    |             
@@ -57,7 +55,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Need for Speed - Underground**    |🇩🇪| 0        | 0%         | 1.5.25    |             
  **Need for Speed - Underground 2**  |🇩🇪| 0        | 0%         | 1.5.25    |             
  **Odama**                           |🇪🇺| 778      | 70% - 92%  | 0.7       |             
- **One Piece: Grand Adventure**      |🇪🇺| 0        | 0%         | 0.7.6.2   |             
+ **One Piece: Grand Adventure**      |🇪🇺| 0        | 0%         | 0.7.6.2   |              
  **phantasy star online<br>episode I & II** |🇪🇺| 7169     | 37% - 97%  | 1.5.1   |             
  **Paper Mario: The<br>Thousand-Year Door** |🇪🇺| 9106     | 97%  | 1.8.0   |
  **Paper Mario: The<br>Thousand-Year Door** |🇺🇸| 8815     | ~ 36% - 97%  | 1.7.2  |             
@@ -77,10 +75,8 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Skies of Arcadia**                |🇪🇺| 8        | 4%         | 1.5.25    | 
  **Sonic Adventure DX**              |🇪🇺| 13435    | 75% - 99%  | 1.5.0     |             
  **Sonic Adventure 2 Battle**        |🇪🇺| 7195     | 61% - 98%  | 1.0.0.0   |             
- **SoulCalibur 2**                   |🇪🇺|          | 0%         | 0.7       |             
  **Soul Calibur 2**                   |🇯🇵|          | 0%         | 1.5.25       |             
- **SpongeBob SquarePants -<br>Lights, Camera, Pants!** |🇩🇪| 0        | 0%         | 1.5.25   |             
- **Spyro: A Hero's Tail**            |🇪🇺| 2        | 0%         | 0.7.6.2   |             
+ **SpongeBob SquarePants -<br>Lights, Camera, Pants!** |🇩🇪| 0        | 0%         | 1.5.25   |          
  **SSX 3**                           |🇪🇺| 0        | 0%         | 1.5.25    | 
  **Star Fox Adventures**             |🇪🇺| 0        | 0%         | 1.5.0     |             
  **Star Fox Assault**                |🇪🇺| 3270     | 97%        | 1.5.25   | [¹](#notes) 
@@ -135,8 +131,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Dragon Quest Swords:<br>The Masked Queen and<br>the Tower of Mirrors**                     |🇺🇸| 3674     | 91%         | 1.5.25   |
  **Driver - San Francisco**          |🇪🇺| 2467      | 28% - 61%  | 1.5.25   | [¹](#notes) 
  **Earth Seeker**                    |🇯🇵| 1649      | 89 - 98%   | 1.5.25   | [¹](#notes) 
- **Elebits**                         |🇺🇸| 2875      | 98%        | 1.5.25   |
- **Eledees**                         |🇪🇺| 2845      | 98%        | 0.7.3.0   |             
+ **Elebits**                         |🇺🇸| 2875      | 98%        | 1.5.25   |      
  **Fatal Frame IV**                  |🇯🇵| 3827      | 99%        | 0.8.16.0  |             
  **Fifa 15 - Legacy Edition**        |🇪🇺| 262   | 6%         | 1.5.25   |             
  **Final Fantasy Crystal Chronicles<br>- Crystal Bearers** |🇺🇸| 2432  | 18% - 23%  | 1.5.25   | [¹](#notes) 
@@ -153,7 +148,6 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Lost in Shadow**                  |🇺🇸| 1730  | 100%       | 1.5.25   |
  **Mario & Sonic At The<br>London 2012 Olympic Games**     |🇪🇺| 5103  | 23% - 91%  | 0.7       |             
  **Mario Kart Wii**                  |🇪🇺| 3278  | 91%        | 1.5.25    | [¹](#notes) 
- **Mario Party 8**                   |🇪🇺| 2735  | 99%        | 0.8.12.0  |             
  **Mario Party 9**                   |🇪🇺| 9836  | 100%       | 1.5.1     |             
  **Mario Strikers Charged Football** |🇪🇺| 1903  | 39% - 45%  | 1.5.25    |            
  **Metroid Prime Trilogy**           |🇪🇺| 23056 | 99%        | 1.5.0     |
@@ -171,8 +165,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **No More Heroes**                  |🇺🇸| 1240  | 20% -66%   | 1.5.25     
  **Opoona**                          |🇺🇸| 280   | 0%         | 1.5.25   |             
  **Pandora's Tower**                 |🇪🇺| 3578  | 49%        | 1.5.25    |             
- **Pitfall: The Big Adventure**      |🇺🇸| 2440  | 7% - 31%   | >1.1.2.0  | [²](#notes)   
- **Punch Out**                       |🇪🇺| ?     | 0%         | 0.7       |             
+ **Pitfall: The Big Adventure**      |🇺🇸| 2440  | 7% - 31%   | 1.1.2.0  | [²](#notes)   
  **Rayman Origins**                  |🇪🇺| 198   | 1%         | 1.5.25    |
  **Red Steel**                       |🇪🇺| 953   | 5% - 26%   | 0.7.3.1   |             
  **Rhythm Heaven Fever**             |🇺🇸| 1349  | 100%       | 1.5.25   |             
@@ -206,16 +199,14 @@ The number of textures refers only to the base textures without mipmaps, the num
  **The Sky Crawlers: Innocent Aces** |🇺🇸| 2413  | 69% - 97%  | 1.5.25   |             
  **Tony Hawk'S Proving Ground**      |🇪🇺| 154   | 0%         | 1.5.25   |             
  **Trauma Center - New Blood**       |🇺🇸| 831   | 70% - 92%  | 1.5.25   |  
- **Valhalla Knights: Eldar Saga**    |🇺🇸| 3666  | ~ 76% - 99%  | 1.5.25 |           
- **WarioWare Smooth Moves**          |🇪🇺| 8482  | 96%        | 0.7       |             
+ **Valhalla Knights: Eldar Saga**    |🇺🇸| 3666  | ~ 76% - 99%  | 1.5.25 |               
  **WarioWare Smooth Moves**          |🇺🇸| 8516  | 96%        | 1.5.25       |        
  **Wii Party**                       |🇪🇺| 7431  | 78% - 99%  | 0.7       |             
  **Wii Play**                        |🇺🇸| 776   | 100%       | 1.5.25       |             
  **Wii Sports Resort**               |🇪🇺| 2600  | 99%        | 1.5.25    |             
  **Wii Sports**                      |🇪🇺| 1212  | 100%       | 0.7       |             
  **Xenoblade Chronicles**            |🇪🇺| 14781 | 98%        | 0.8.3.3   | [¹](#notes) 
- **Xenoblade Chronicles**            |🇺🇸| 12888 | ~ 87% - 100% | 1.5.25   | [¹](#notes)
- **Zack And Wiki:<br>Quest For Barbaros' Treasure**|🇪🇺| 4533  | 34% - 58%  | 0.7.1     |             
+ **Xenoblade Chronicles**            |🇺🇸| 12888 | ~ 87% - 100% | 1.5.25   | [¹](#notes)       
  **Zack And Wiki:<br>Quest For Barbaros' Treasure**|🇺🇸| 4688  | 34% - 58%  | 1.5.25     |             
 
 ## WiiWare
