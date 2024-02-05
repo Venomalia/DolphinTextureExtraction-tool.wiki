@@ -1,4 +1,5 @@
-This guide explains how to create a texture pack quick and easi using the DolphinTextureExtraction tool and AI.
+This guide explains how to quickly and easily create a texture pack using the DolphinTextureExtraction tool and AI.
+If you follow these steps, you can create a texture pack within a few minutes.
 
 ## Required Software
 * [DolphinTextureExtraction tool](https://github.com/Venomalia/DolphinTextureExtraction-tool/releases)
