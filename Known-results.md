@@ -180,8 +180,10 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Sonic And The Secret Rings**      |🇺🇸| 2198   | ~57%-85%         | 1.7.2   |             
  **Spectrobes: Origins**             |🇺🇸| 13123 | 88% - 100% | 1.5.25   |             
  **Star Wars: The Force Unleashed**  |🇺🇸| 4618  | 98%        | 1.5.25   |             
- **Super Mario Galaxy 1**            |🇪🇺| 3541  | 100%       | 1.5.0     |             
- **Super Mario Galaxy 2**            |🇪🇺| 3208  | 99%        | 1.5.0     |             
+ **Super Mario Galaxy 1**            |🇪🇺| 3541  | 100%       | 1.5.0     | 
+ **Super Mario Galaxy 1**            |🇯🇵| 3506  | 100%       | 1.8.0     |            
+ **Super Mario Galaxy 2**            |🇪🇺| 3208  | 99%        | 1.5.0     |
+ **Super Mario Galaxy 2**            |🇯🇵| 3126  | 99%        | 1.8.0     |             
  **Super Paper Mario**               |🇪🇺| 9380  | 89% - 100% | 1.5.1     |             
  **Super Smash Bros. Brawl**         |🇪🇺| 15973 | 99%        | 1.5.25   |             
  **Super Swing Golf Season 2**       |🇺🇸| 5751  | 25 - 90%   | 1.6.9    | [²](#notes)   
@@ -201,9 +203,13 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Trauma Center - New Blood**       |🇺🇸| 831   | 70% - 92%  | 1.5.25   |  
  **Valhalla Knights: Eldar Saga**    |🇺🇸| 3666  | ~ 76% - 99%  | 1.5.25 |               
  **WarioWare Smooth Moves**          |🇺🇸| 8516  | 96%        | 1.5.25       |        
- **Wii Party**                       |🇪🇺| 7431  | 78% - 99%  | 0.7       |             
- **Wii Play**                        |🇺🇸| 776   | 100%       | 1.5.25       |             
- **Wii Sports Resort**               |🇪🇺| 2600  | 99%        | 1.5.25    |             
+ **Wii Party**                       |🇪🇺| 7431  | 78% - 99%  | 0.7       |   
+ **Wii Party**                       |🇯🇵| 5944  |  77%       | 1.8.0      |          
+ **Wii Play**                        |🇺🇸| 776   | 100%       | 1.5.25       |   
+ **Wii Play**                        |🇯🇵| 756   | 100%       | 1.8.0     |
+ **Wii Play: Motion**                |🇯🇵| 3706  | 91%        | 1.8.0     |
+ **Wii Sports Resort**               |🇪🇺| 2600  | 99%        | 1.5.25    | 
+ **Wii Sports Resort**               |🇯🇵| 2470  | 99%        | 1.8.0     |            
  **Wii Sports**                      |🇪🇺| 1212  | 100%       | 0.7       |             
  **Xenoblade Chronicles**            |🇪🇺| 14781 | 98%        | 0.8.3.3   | [¹](#notes) 
  **Xenoblade Chronicles**            |🇺🇸| 12888 | ~ 87% - 100% | 1.5.25   | [¹](#notes)       
