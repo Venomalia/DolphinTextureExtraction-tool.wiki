@@ -117,7 +117,7 @@ The number of textures refers only to the base textures without mipmaps, the num
  **Arc Rise Fantasia**               |🇪🇺| 7840      | 100%       | 0.7.9.1   | [¹](#notes) 
  **Arc Rise Fantasia**               |🇺🇸| 6635      | 84%        | 1.5.25    |
  **Avatar - The Legend of Aang**     |🇪🇺| 149       | 99%        | 1.5.25    |
- **Big Brain Academy: Wii Degree*    |🇯🇵|  3681     | 100%       | 1.8.0     |
+ **Big Brain Academy: Wii Degree**    |🇯🇵|  3681     | 100%       | 1.8.0     |
  **Bleach: Shattered Blade**         |🇺🇸| 1595      | 35% - 84%  | 1.5.1.527 |                      
  **Boom Blox**                       |🇺🇸| 10        | 0%         | 1.5.25    |             
  **Boom Street**                     |🇪🇺| 4856      | 100%       | 0.7       |             
