@@ -220,9 +220,30 @@ The number of textures refers only to the base textures without mipmaps, the num
 ## WiiWare
  **Name**                            |🌐| Textures | Rate       | Version   | Info        
 :------------------------------------|--|:--------:|:----------:|:---------:|:------------
- Bomberman Blast                     |🇪🇺|1611      |98%         |1.0.2.1    |
- Final Fantasy Crystal Chronicles -<br>My Life As a Darklord|🇺🇸|749|86% - 95%|1.5.25|
- Final Fantasy Crystal Chronicles -<br>My Life As a King|🇺🇸|527|92%|1.5.25|
+ **Adventure Island The Beginning** | 🇺🇸 | 1235 | 99% | 1.8.0 
+ **ANIMA Ark Of Sinners** | 🇺🇸 | 191 | 95% | 1.8.0  | Only dumps text/splash screens.
+ **Blaster Master Overdrive** | 🇺🇸 | 196 | 6% | 1.8.0 
+ **Bomberman Blast** | 🇪🇺 | 1611 | 98% | 1.0.2.1
+ **Bomberman Blast** | 🇺🇸 | 1357 | 100% | 1.8.0 
+ **Castlevania The Adventure ReBirth** | 🇺🇸 | 177 | 85% | 1.8.0  | Only dumps text/splash screens.
+ **Cave Story** | 🇺🇸 | 228 | 94% | 1.8.0  | Only dumps text/splash screens.
+ **Contra ReBirth** | 🇺🇸 | 177 | 91% | 1.8.0  | Only dumps text/splash screens.
+ **Dracula Undead Awakening** | 🇺🇸 | 1213 | 99% | 1.8.0 
+ **Excitebike World Rally** | 🇺🇸 | 191 | 67% | 1.8.0 
+ **Final Fantasy Crystal Chronicles<br>My Life As A Darklord** | 🇺🇸 | 831 | 97% | 1.8.0 
+ **Final Fantasy Crystal Chronicles<br>My Life As A King** | 🇺🇸 | 609 | 98% | 1.8.0 
+ **Fluidity** | 🇺🇸 | 191 | 98% | 1.8.0  | Only dumps text/splash screens.
+ **Jett Rocket** | 🇺🇸 | 259 | 94% | 1.8.0 
+ **LIT** | 🇺🇸 | 561 | 100% | 1.8.0 
+ **LostWinds Winter Of The Melodias** | 🇺🇸 | 191 | 87% | 1.8.0  | Only dumps text/splash screens.
+ **My Pokemon Ranch** | 🇺🇸 | 191 | 51% | 1.8.0 
+ **NyxQuest Kindred Spirits** | 🇺🇸 | 0 | 0% | 1.8.0 
+ **Pokemon Mystery Dungeon<br>Go For It! Radiant Adventure Squad** | 🇯🇵 | 190 | 97% | 1.8.0  | Only dumps text/splash screens.
+ **Pokemon Mystery Dungeon<br>Keep Going! Wildfire Adventure Squad** | 🇯🇵 | 190 | 97% | 1.8.0  | Only dumps text/splash screens.
+ **Pokemon Mystery Dungeon<br>Let's Go! Tempest Adventure Squad** | 🇯🇵 | 190 | 97% | 1.8.0  | Only dumps text/splash screens.
+ **Pokemon Rumble** | 🇺🇸 | 177 | 94% | 1.8.0  | Only dumps text/splash screens.
+ **The Magic Obelisk** | 🇺🇸 | 374 | ~4-8% | 1.8.0 
+ **World Of Goo** | 🇺🇸 | 194 | 95% | 1.8.0  | Only dumps text/splash screens.
 
 ## Notes
 1. Set **Force** extract textures from unknown formats to `true`.
