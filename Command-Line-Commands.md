@@ -34,7 +34,7 @@ Parameter||Description
 These can only be used in certain context.
 Parameter||Description
 ---|-|---
--force|-f|Tries to extract unknown files, may cause errors!
+-force|-f|Tries to extract unknown files, can increase the extraction rate, may cause errors!
 -recursiv `i`|-r `i`| How far to extract Recursive, 0 for infinity **(default 0)**
 -mip|-m|Extracts mipmaps
 -Dolphinmipdetection|-dmd|Tries to imitate [dolphin](https://github.com/dolphin-emu/dolphin/pull/9737) mipmap detection.
